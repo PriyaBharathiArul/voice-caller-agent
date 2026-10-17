@@ -1,0 +1,27 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training
+[00:09] RECEPTIONIST: Thanks for calling Tivic Point Orthopaedics. Part of [company]. May I help you today?
+[00:18] PATIENT: Hi, I'd like to book my first appointment for right knee pain.
+[00:26] RECEPTIONIST: So you're calling from the number we have on file.
+[00:28] RECEPTIONIST: Am I speaking with Maria?
+[00:31] PATIENT: No, this is Daniel Brooks.
+[00:36] RECEPTIONIST: Please provide your full date of birth.
+[00:38] PATIENT: Sure, it's July fourth, two thousand.
+[00:48] RECEPTIONIST: Thanks. Daniel?
+[00:50] RECEPTIONIST: Since this is your first visit, and you have right knee pain, would you like to schedule a new patient consultation for your knee?
+[00:57] PATIENT: Yes, that sounds good. I'd like a weekday morning appointment next week, if possible.
+[01:07] RECEPTIONIST: Do you have a specific provider you'd like to see? Or are you open to any available provider?
+[01:12] PATIENT: I'm open to any available provider, thanks.
+[01:18] RECEPTIONIST: Let me check for weekday morning openings next week with any available provider.
+[01:23] PATIENT: Sure.
+[01:23] RECEPTIONIST: I thought a weekday
+[01:25] PATIENT: Yes, a weekday morning appointment next week, please. Ideally Tuesday or Wednesday before 11.
+[01:38] RECEPTIONIST: There is a morning opening on Monday. October nineteenth at ten thirty AM with Abeker. Would you like to book that, or should I check for Tuesday and Wednesday morning slots?
+[01:48] PATIENT: Please check for Tuesday and Wednesday morning slots instead.
+[01:55] RECEPTIONIST: There is a nine AM opening on Tuesday, October twentieth with Abeker. Would you like to book that slot?
+[02:02] PATIENT: Yes, please book me for nine AM on Tuesday, October twentieth with Dr. Abeker.
+[02:12] RECEPTIONIST: Your appointment is set for Tuesday, October twentieth at nine AM with doctor Adam Bricker. And Pivot Point Orthopedics. Please bring your photo ID insurance card, a list of your current medications, and any imaging discs if you have them.
+[02:29] RECEPTIONIST: Would you like me to send you a text message with these details?
+[02:32] PATIENT: Yes, please send me a text with the details.
+[02:38] RECEPTIONIST: A text with your appointment details has already been sent to your phone ending in four six five zero. Let me know if you need anything else.
+[02:45] PATIENT: No, that's all. Thanks, bye!
+[02:45] (patient hung up)

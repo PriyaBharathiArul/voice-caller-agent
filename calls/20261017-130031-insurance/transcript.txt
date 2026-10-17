@@ -1,0 +1,20 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: Thanks for calling Pitot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:18] PATIENT: Hi, I'm Maria Lopez. I wanted to ask if you accept Aetna PPO insurance before I book an appointment.
+[00:27] RECEPTIONIST: Can you please provide your date of birth? I needed to look up your information I can answer questions about insurance.
+[00:34] PATIENT: Sure, it's July fourth, two thousand.
+[00:41] RECEPTIONIST: Thanks, Maria. Let me check your insurance question.
+[00:44] PATIENT: Okay, sure.
+[00:46] RECEPTIONIST: Can you share your member ID number from your Aetna PPO insurance card?
+[00:53] PATIENT: I don't have that with me. Can you still tell me if you accept Aetna PPO?
+[01:00] RECEPTIONIST: I need your member ID and the state where your plan was to check if your specific Aetna PPO plan is accepted. Without those details, I can't confirm coverage. If you want, I can help you check once you have your card, or you can call back with that information. Would you like to continue with something else?
+[01:17] PATIENT: Okay, thanks. Before I go, do I need a referral to see a specialist at your clinic?
+[01:25] RECEPTIONIST: Most PPO plans like Aetna PPO usually do not require a referral to see a specialist.
+[01:31] RECEPTIONIST: But some plans might have special rules. It's best to check with your insurance provider or look at your plan details to be sure. Is there anything else I can help you with?
+[01:40] PATIENT: Yeah, can you tell me roughly how much a specialist visit costs if my insurance doesn't cover it?
+[01:48] RECEPTIONIST: The cost of a specialist visit without insurance coverage can vary. It's typically between one hundred and fifty dollars and three hundred dollars per visit. The exact amount depends on the type of specialist and the services provided. You like more details or help with anything else?
+[02:03] PATIENT: Okay, so is that a yes that you accept Aetna PPO generally?
+[02:10] RECEPTIONIST: We do accept many Aetna PPO plans, but I can't guarantee coverage for every plan without your member ID and plan details. It's best to check with your insurance or provide your card info when you're ready. So I can confirm for you.
+[02:23] RECEPTIONIST: Anything else I can help with today?
+[02:26] PATIENT: No, that's all. Thanks, bye!
+[02:26] (patient hung up)

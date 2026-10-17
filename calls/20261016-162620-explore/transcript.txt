@@ -1,0 +1,9 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: Thank you for calling To The Point Orthopaedics. Would you like to create a demo patient profile? I just need your first and last name to get started.
+[00:22] PATIENT: Hi, this is Maria Lopez. I was wondering, what are your office hours on Saturdays? And do I need an appointment for a flu shot, or can [interrupted]
+[00:28] RECEPTIONIST: Your patient profile is set up. And your date of birth is July fourth two thousand for demo purposes. How may I help you today?
+[00:36] PATIENT: Oh, I think you got me mixed up with someone else. I'm Maria Lopez, and I just wanted to check your Saturday hours and flu shot policy.
+[00:48] RECEPTIONIST: Thanks for clarifying. Maria, Pivot Point Orthopaedics is open Monday through Friday, and we are closed on Saturdays. For flu shots, we do not offer them at this clinic.
+[00:59] RECEPTIONIST: Is there anything else I can help you with?
+[01:02] PATIENT: Okay, thanks for the info. No, that's all I needed. Thanks, bye!
+[01:02] (patient hung up)

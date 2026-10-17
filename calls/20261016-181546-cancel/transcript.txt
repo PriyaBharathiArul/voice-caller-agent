@@ -1,0 +1,21 @@
+[00:06] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:10] RECEPTIONIST: Thanks for calling Pivot Point Orthopedics. Part of [company]. How may I help you today?
+[00:19] PATIENT: Hi, this is Maria Lopez. I'd like to cancel my appointment this Friday morning.
+[00:27] RECEPTIONIST: Please provide your date of birth.
+[00:30] PATIENT: Sure, it's July fourth, two thousand.
+[00:52] RECEPTIONIST: Let me try to pull up your upcoming appointments. One moment.
+[00:56] PATIENT: Sure.
+Sorry, go ahead. [interrupted]
+[00:57] RECEPTIONIST: I see you have
+[00:59] PATIENT: Yes, I'm still here.
+The appointment is for lower back pain, right?
+[01:06] RECEPTIONIST: Your appointment is with Kelly Noble. MD on Monday, October nineteenth. Would you like to cancel this appointment? So, can you tell me the reason for canceling?
+[01:18] PATIENT: Actually, it was supposed to be with Dr. Patel, but my back pain has gotten better so I don't need the appointment anymore. Please cancel it.
+No, thanks. I don't want to reschedule.
+[01:32] RECEPTIONIST: I can't cancel your appointment right now, but I'll connect you to our patient support team for help. Please stay on the line.
+[01:38] PATIENT: Okay, thanks.
+[01:38] RECEPTIONIST: Transferring you now. Thank you.
+[01:40] PATIENT: Okay, thanks.
+[01:42] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
+[01:47] (patient hung up)
+[01:47] PATIENT: Okay, thanks. Bye!

@@ -1,0 +1,25 @@
+# Simple scheduling: a new patient books a first visit for knee pain.
+name: new_appointment
+voice: aura-2-iris-en
+
+patient:
+  name: Maria Lopez
+  dob: July 4, 2000  # the demo line assigns this DOB to every new profile
+  phone: 978-925-4650  # the caller ID; their system has it on file for Maria
+
+goal: >
+  Book your first appointment for right knee pain. You'd like a weekday morning next week,
+  ideally Tuesday or Wednesday before 11. Get a confirmed day, time and doctor before you hang up.
+
+facts:
+  - Your right knee has hurt for about three weeks, worse going down stairs. You play pickup basketball.
+  - You've never been to this clinic before. No referral.
+  - You have Blue Cross Blue Shield PPO insurance.
+
+personality: >
+  Relaxed, polite, a bit casual. Works an office job, so mornings are easiest.
+
+success_criteria:
+  - The agent collects the reason for the visit and offers specific available times.
+  - The final day, time and provider are clearly confirmed back to the patient.
+  - Any question about being a new patient or insurance is handled sensibly.

@@ -1,0 +1,20 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:12] PATIENT: Hello, [interrupted]
+[00:12] RECEPTIONIST: For calling Pivot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:18] PATIENT: Hi, I'd like to book an appointment.
+[00:23] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Maria?
+[00:28] PATIENT: No, this is Kevin O'Neil.
+[00:34] RECEPTIONIST: Please provide your full date of birth.
+[00:36] PATIENT: It's July fourth, two thousand.
+[00:46] RECEPTIONIST: I had trouble pulling up your record. Let me try that again.
+[00:50] PATIENT: Sure.
+[00:51] RECEPTIONIST: I'm still having
+[00:52] PATIENT: Sorry, go ahead.
+[00:56] RECEPTIONIST: I wasn't able to find your record in our system. I can have our clinic support team follow-up with you to help book your appointment. Would you like me to document your request for them?
+[01:07] PATIENT: Yes, please. I need to book an appointment for a sprained wrist. I'd like it on Sunday at 10 in the morning if possible. I work long shifts all week.
+[01:17] RECEPTIONIST: I can't look the appointment directly since I couldn't find your record. I'll connect you to our patient support team now so they can help you schedule for your preferred time. Please stay on the line.
+[01:28] RECEPTIONIST: Transferring you now. Thank you.
+[01:31] PATIENT: Is there any weekend option at all for an appointment? [interrupted]
+[01:31] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
+[01:35] PATIENT: Okay, I understand. Can you tell me the earliest weekday slot you have after 4 PM?
+[01:36] (patient hung up)

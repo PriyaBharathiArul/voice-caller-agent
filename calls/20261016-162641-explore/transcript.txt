@@ -1,0 +1,10 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: Thank you for calling Pivot Point Orthopaedics. Would you like to create a demo patient profile? I just need your first and last name to get started.
+[00:21] PATIENT: Hi, this is Maria Lopez. I'm calling to find out your office hours on Saturdays and whether I need an appointment for a flu shot or if I can just [interrupted]
+[00:27] RECEPTIONIST: Your patient profile is set up. And your date of birth is July fourth two thousand for demo purposes. How may I help you today?
+[00:35] PATIENT: Thanks, but I'm actually calling about your office hours on Saturdays and if I need an appointment for a flu shot or if I can just walk in.
+[00:44] RECEPTIONIST: Pivot Point Orthopedic is open Monday through Friday, but we are closed on Saturdays. For flu shots, we recommend scheduling an appointment rather than walking in. Would you like help booking an appointment?
+[00:57] PATIENT: Okay, thanks for letting me know about Saturdays. No, I just wanted to check, so no appointment is needed since you’re closed then. Thanks for the info!
+[01:07] RECEPTIONIST: You bought it. Since we're closed on Saturdays, you'd need to come in during the week and schedule ahead for a flu shot. Let me know if you have any other questions.
+[01:16] PATIENT: No, that's all. Thanks, bye!
+[01:16] (patient hung up)

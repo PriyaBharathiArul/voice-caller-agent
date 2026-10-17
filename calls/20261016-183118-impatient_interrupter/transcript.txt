@@ -1,0 +1,27 @@
+[00:04] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:08] RECEPTIONIST: For calling Pivot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:17] PATIENT: Hi, I need to book the earliest appointment available for a shoulder injury this week.
+[00:26] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Maria?
+[00:30] PATIENT: Yep, that's me.
+[00:34] RECEPTIONIST: Please provide your date of birth.
+[00:37] PATIENT: July fourth, two thousand.
+[00:43] RECEPTIONIST: For your shoulder injury, would you say this is an urgent issue that needs prompt attention? Or is it more of a routine concern? This helps me book the right type of appointment for you.
+[00:54] PATIENT: It's urgent. I want the soonest slot, any day this week.
+[01:05] RECEPTIONIST: You already have an acute appointment booked for your shoulder injury with doctor Kelly Noble on Thursday, October twenty second at three PM at Pivot Point Orthopedics. Since you can't have two of the same type, would you like to keep this appointment reschedule it for an earlier time? Or discuss other options?
+[01:23] PATIENT: The earlier one, please. Can you check if there's anything before Thursday?
+[01:32] RECEPTIONIST: You have two upcoming appointments. A follow-up on Monday, October nineteenth at one PM, and an acute visit for your shoulder on Thursday, October twenty second at three PM. Both with doctor Kelly Noble. Would you like to move the Thursday acute visit to an earlier date, or are you hoping to change the Monday follow-up instead?
+[01:52] PATIENT: Move the Thursday one earlier, please. What’s the soonest?
+[02:00] RECEPTIONIST: The next opening for your shoulder injury with doctor Kelly Noble is Monday, October nineteenth at nine AM at Pivot Point Orthopedics. Would you like to move your appointment to this time?
+[02:13] PATIENT: Sure, move it to Monday at nine AM.
+[02:21] RECEPTIONIST: Can you tell me the reason you need to reschedule your appointment?
+[02:25] PATIENT: I hurt my left shoulder bench pressing two days ago and need it checked ASAP.
+[02:32] RECEPTIONIST: Just to confirm, you want to move your shoulder injury appointment. With doctor Kelly Noble to Monday, October nineteenth at nine a. M. At Pivot Point Orthopaedics.
+[02:42] RECEPTIONIST: Is that correct?
+[02:44] PATIENT: Yes, that's correct.
+[02:52] RECEPTIONIST: Your appointment for your shoulder injury is now set for Monday, October nineteenth. At nine am with Doctor. Kelly Noble, Would you like me to send you a text message with these details?
+[03:05] PATIENT: Yes, please. My number is nine seven eight, nine two five, four six five oh.
+[03:14] RECEPTIONIST: I have your number as nine seven eight nine two five four six five zero
+[03:20] PATIENT: Yep, that’s right.
+[03:24] RECEPTIONIST: Perfect. Your appointment details have been sent to that number. There anything else I can help you with today?
+[03:31] PATIENT: No, that’s all. Thanks, bye!
+[03:31] (patient hung up)

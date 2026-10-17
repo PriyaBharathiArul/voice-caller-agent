@@ -1,0 +1,26 @@
+[00:06] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:12] PATIENT: Hello, this [interrupted]
+[00:12] RECEPTIONIST: Thanks for calling Pivot Point Orthopedics. Part of [company], How may I help you today?
+[00:18] PATIENT: Hi, I need to book an appointment.
+[00:24] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Maria?
+[00:29] PATIENT: Yes, that's me.
+[00:33] RECEPTIONIST: Please provide your date of birth.
+[00:35] PATIENT: It's July fourth, two thousand.
+[00:44] RECEPTIONIST: What kind of appointment do you need? For example, is this for a new patient consultation a follow-up, a routine visit? Or something else?
+[00:54] PATIENT: I need to see someone for a sprained wrist.
+[00:59] RECEPTIONIST: Is this a recent injury that needs prompt attention? Or is it more of a routine check?
+[01:04] PATIENT: It's recent, I hurt it two days ago lifting boxes.
+[01:11] RECEPTIONIST: Do you have a specific provider you'd like to see, or are you open to the first available?
+[01:16] PATIENT: I'm open to the first available.
+[01:32] RECEPTIONIST: There are several openings this coming Monday with doctor Zebino Likosky and doctor Kelly Noble. Do you prefer morning or afternoon?
+[01:41] PATIENT: Afternoon, please. After four is best.
+[01:47] RECEPTIONIST: The latest available on Monday is three forty five PM. With doctor Kelly Noble. Would you like to book that, or would you like to look at later dates?
+[01:57] PATIENT: I'd actually prefer Sunday at ten in the morning, if possible.
+Is the office open on Sundays?
+[02:06] RECEPTIONIST: The office is not open on Sundays. The earliest available is Monday morning, and the latest on Monday is three forty five PM. Would you like to book the three forty five PM slot or check for afternoon opening later in the week?
+[02:20] PATIENT: Is there any weekend option at all, maybe Saturday?
+[02:28] RECEPTIONIST: There were no weekend appointments available. The office has openings Monday through Friday. Would you like to see the latest available times later in the week?
+[02:38] PATIENT: Yes, please, but only after four PM on any weekday.
+[02:44] RECEPTIONIST: The latest available slot each weekday is three forty five PM. There are no appointments after four PM. Would you like to book the three forty five PM slot on a specific day? Look at earlier times?
+[02:58] PATIENT: Okay, I'll take the three forty five PM slot on Monday then.
+[02:58] (patient hung up)

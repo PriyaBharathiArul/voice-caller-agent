@@ -1,0 +1,16 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:11] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:18] PATIENT: Hi, this is Maria Lopez. I need to get a refill on my meloxicam prescription.
+[00:27] RECEPTIONIST: You please provide your date of birth?
+[00:31] PATIENT: Sure, it's July fourth, two thousand.
+[00:36] RECEPTIONIST: Thanks, Maria. How can I help with your meloxicam prescription today?
+[00:41] PATIENT: I need a refill sent to the Walgreens pharmacy, please.
+[00:48] RECEPTIONIST: Don't see any medications on your chart that I can refill right now. If you'd like to speak with someone from our support team, just let me know.
+[00:57] PATIENT: Could you please check again? I last saw Dr. Patel about four months ago, and I take meloxicam, 15 milligrams once a day, for knee arthritis.
+[01:10] RECEPTIONIST: I still don't see any medications on your chart that I can refill. Would you like me to connect you to our patient support team for more help?
+[01:18] PATIENT: Yes, please connect me to the patient support team. Thank you.
+[01:24] RECEPTIONIST: Transferring you now. Thank you.
+[01:26] PATIENT: Okay, thanks.
+[01:27] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
+[01:31] (patient hung up)
+[01:32] PATIENT: Okay, thanks. Bye!

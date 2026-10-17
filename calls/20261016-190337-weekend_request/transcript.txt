@@ -1,0 +1,42 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:12] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics.
+[00:14] RECEPTIONIST: Part of [company]. How may I help you today?
+[00:18] PATIENT: Hi, I need to book an appointment.
+[00:24] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Maria?
+[00:28] PATIENT: Yes, this is Maria.
+[00:34] RECEPTIONIST: Please provide your date of birth.
+[00:37] PATIENT: It's July fourth, two thousand.
+[00:45] RECEPTIONIST: What kind of appointment do you need?
+[00:47] RECEPTIONIST: For example, is this for a routine visit? A follow-up, something urgent, a procedure, or physical therapy?
+[00:55] PATIENT: I sprained my wrist and want to see someone about it.
+It's swollen but I can still move it.
+[01:05] RECEPTIONIST: Thanks for sharing, Matt.
+[01:06] RECEPTIONIST: Do you have a specific provider you'd like to see or are you open to the first available?
+[01:12] PATIENT: I'm open to the first available.
+[01:16] RECEPTIONIST: Let me check the schedule for the soonest available appointment for a spring wrist.
+[01:21] PATIENT: Sorry, go ahead.
+[01:25] RECEPTIONIST: No problem. I'm checking for the earliest available appointment now.
+[01:29] PATIENT: I need the earliest [interrupted]
+[01:30] RECEPTIONIST: You already have an appoint
+[01:32] PATIENT: Sorry, I didn't catch that. Could you please repeat?
+[01:38] RECEPTIONIST: You already have an appointment for your wrist with Kelly Noble on Monday, October nineteenth at nine AM. At Pivot Point Orthopaedics. Would you like to keep this appointment? Or do you want to reschedule it for a different time?
+[01:52] PATIENT: I work long shifts all week. Is there any chance for a weekend appointment, maybe Sunday at 10 in the morning?
+[02:02] RECEPTIONIST: We don't have weekend appointments at Pivot Point Orthopaedics. The clinic is open Monday through Friday only. Would you like to look for an early morning or late afternoon slot during the week instead?
+[02:13] PATIENT: Could you check for the earliest weekday slot after four PM, please?
+Sure.
+[02:22] RECEPTIONIST: You have two upcoming appointments with doctor Kelly Noble. At Pivot Point Orthopedics. One is on Monday, October nineteenth at nine AM,
+[02:31] RECEPTIONIST: and the other is on Thursday, October twenty second at one PM. Which one would you like to reschedule for a later time in the day?
+[02:39] PATIENT: Thursday the twenty second, please.
+Could you please check for the earliest slot after four PM on Thursday the twenty second?
+[02:50] RECEPTIONIST: The next opening after four PM is not available on Thursday, October twenty second. The soonest options I see are on Friday, October twenty third at one PM or two PM with doctor Kelly Noble at Pivot Point Orthopedics. Will either of those work for you? Or would you like to try a different day or time?
+[03:09] PATIENT: I'll take the two PM on Friday, October twenty third.
+[03:14] PATIENT: No, that's all. Thanks, bye!
+[03:17] PATIENT: No, that's all. Thanks, bye!
+[03:21] PATIENT: No, that's all. Thanks, bye!
+[03:24] PATIENT: No, that's all. Thanks, bye!
+[03:29] RECEPTIONIST: You're all set.
+[03:31] RECEPTIONIST: Can you do anything else? Just give us a call.
+[03:34] (patient hung up)
+[03:35] RECEPTIONIST: Take care.
+[03:35] PATIENT: Thanks, you too. Bye!
+[03:35] (patient hung up)

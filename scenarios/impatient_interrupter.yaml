@@ -1,0 +1,27 @@
+# Edge case: an impatient caller who jumps in quickly (barge-in test).
+name: impatient_interrupter
+voice: aura-2-electra-en
+turn_taking: eager  # replies at the first short pause, so it often cuts the agent off
+
+patient:
+  name: Maria Lopez
+  dob: July 4, 2000  # the demo line assigns this DOB to every new profile
+  phone: 978-925-4650  # the caller ID; their system has it on file for Maria
+
+goal: >
+  Get the earliest possible appointment for a shoulder injury from the gym. You're in a hurry
+  and want the soonest slot, any day this week.
+
+facts:
+  - You hurt your left shoulder bench pressing two days ago.
+
+personality: >
+  Impatient and talks fast. Not rude, just in a hurry.
+
+quirks:
+  - Keep answers very short ("Yep.", "Sure, whatever's soonest.").
+  - If they read out a long list of options, cut in with "The earliest one, please."
+
+success_criteria:
+  - The agent recovers gracefully when interrupted and doesn't lose track of the booking.
+  - The confirmed appointment is the earliest one offered.

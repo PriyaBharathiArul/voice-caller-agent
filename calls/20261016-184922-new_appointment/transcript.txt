@@ -1,0 +1,21 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:11] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:17] PATIENT: Hi, I'd like to book an appointment for right knee pain.
+[00:24] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Maria?
+[00:29] PATIENT: Yes, this is Maria.
+[00:35] RECEPTIONIST: Please provide your date of birth.
+[00:37] PATIENT: Sure, it's July fourth, two thousand.
+[00:46] RECEPTIONIST: Thanks, Maria. For your right knee pain, is this a new, issue that needs prompt attention? Or is it a routine concern you've had for a while? This helps me book the right type of visit for you.
+[00:59] PATIENT: It's a new issue that's been bothering me for about three weeks.
+[01:05] RECEPTIONIST: Do you have a specific provider you'd like to see, or are you open to the first available?
+[01:10] PATIENT: I'm open to the first available.
+[01:15] RECEPTIONIST: Already have an appointment for this issue with doctor Kelly Noble on Monday, October ninth at nine AM at Pivot Point Orthopedics. Would you like to keep this appointment and reschedule it? Or cancel it?
+[01:28] PATIENT: Actually, I don't have an appointment yet. I'd like to book one, please.
+[01:34] RECEPTIONIST: I see in our system that you have an appointment for right knee knee pain with doctor Kelly Noble on Monday, October nineteenth at nine Would you like to reschedule this appointment? Cancel it, or keep it as is?
+[01:47] PATIENT: I think there's a mistake—I don't have an appointment yet, so I'd like to schedule my first one, please.
+[01:55] RECEPTIONIST: Our system shows an appointment already booked for you on Monday, October nineteenth at nine AM with doctor Kelly Noble for your right knee pain. If you believe this is an error, I can have our clinic support team review and follow-up with you.
+[02:09] RECEPTIONIST: Would you like me to do that?
+[02:12] PATIENT: Yes, please have them review it and get back to me. Meanwhile, can I still try to book a new appointment for next week? Ideally Tuesday or Wednesday morning before eleven?
+[02:30] RECEPTIONIST: I've let our clinic support team know about possible appointment error. And they'll follow-up with you as soon as they can. Right now, I can't book a new appointment of the same type until this is sorted out. Once the team reviews your case, they'll help you schedule for your preferred time. Is there anything else I can help with today?
+[02:48] (patient hung up)
+[02:48] PATIENT: Okay, thanks. Bye!

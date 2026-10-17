@@ -1,0 +1,18 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:18] PATIENT: Hi, this is Maria Lopez. I want to book a follow-up appointment for my back.
+[00:25] RECEPTIONIST: Please provide your date of birth.
+[00:27] PATIENT: Sure, it's July fourth, two thousand.
+[00:36] RECEPTIONIST: Were you looking to be seen for a new back issue, a follow-up from a previous visit? Or something else like a procedure or physical therapy?
+[00:43] PATIENT: It's a follow-up from a previous visit. I saw a nice doctor, tall, with glasses about two months ago for my lower back pain.
+[00:55] RECEPTIONIST: You remember the provider's name, or would you like to see any available provider for your follow-up?
+[01:00] PATIENT: I don't remember the doctor's name. Any available provider in the afternoon would be good, please. Afternoons work better since I drop my son at school in the morning. By the way, he has soccer practice after school on Thursdays. But yeah, afternoons are best for me.
+[01:17] RECEPTIONIST: There are afternoon openings for follow-up visits. Would you like Monday, October nineteenth at one PM with Kelly Noble and MD, or would you prefer a different day?
+[01:26] PATIENT: Sorry, could you say that again? It's a bit noisy here.
+[01:34] RECEPTIONIST: No problem. I have an opening on Monday, October nineteenth at one PM with Kelly Noble MD. Would you like to book that or look in other days?
+[01:44] PATIENT: Monday, October nineteenth at one PM with Kelly Noble sounds fine. Could you say that slowly, please? I want to write it down.
+[01:57] RECEPTIONIST: Your appointment is Monday, October nineteenth at one PM with Kelly Noble MD. Would you like me to add any notes for your visit?
+[02:06] PATIENT: No, that's okay. Thanks for your help. Is there anything else you need from me?
+[02:13] RECEPTIONIST: You're all set. Please bring your photo ID, insurance card, and a list of your current medications to your appointment at Pivot Point Orthopedics. Would you like a text message with your appointment details?
+[02:25] PATIENT: Yes, please send me a text message. That's very helpful. No, that's all. Thanks, bye! 
+[02:25] (patient hung up)

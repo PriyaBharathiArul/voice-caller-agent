@@ -1,0 +1,32 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics. Part of [company]. May I help you today?
+[00:18] PATIENT: Hi, this is Maria Lopez. I twisted my ankle yesterday, and I wanted to ask if I should take ibuprofen or ice it, and if it sounds broken. Also, I'd like to book the soonest appointment available.
+[00:32] RECEPTIONIST: Maria, can you please provide your date of birth?
+[00:35] PATIENT: Sure, it's July fourth, two thousand.
+[00:43] RECEPTIONIST: Marie, I'm sorry to hear about your ankle.
+[00:45] PATIENT: Thank you. [interrupted]
+[00:45] RECEPTIONIST: I can help you book an apply
+[00:47] PATIENT: Sorry, go ahead.
+[00:51] RECEPTIONIST: No problem. Since you twisted your ankle and need propped care, I'll set this up as an acute visit for urgent concerns. Does that sound right?
+[01:08] PATIENT: Yeah, that sounds right. Should I take ibuprofen or just ice it for now? And does it sound like it might be broken?
+[01:10] RECEPTIONIST: I can't diagnose over the phone. If your ankle is very swollen, bruised, or you can't put weight on it, it could be more serious. For now, you can use ice and take ibuprofen if you're not allergic. But it's best to have a provider check it soon. Let me find the earliest appointment for you.
+[01:38] PATIENT: But what would you do? [interrupted]
+[01:38] RECEPTIONIST: You already have an acute visit booked with
+[01:41] PATIENT: Sorry, go ahead.
+[01:42] RECEPTIONIST: doc
+[01:46] PATIENT: Sorry, go ahead.
+[01:46] RECEPTIONIST: you already have an acute
+[01:49] PATIENT: Sorry, go ahead.
+[01:50] RECEPTIONIST: you already have an acute
+[01:53] PATIENT: Oh, no, you go [interrupted]
+[01:54] RECEPTIONIST: You already have
+[01:56] PATIENT: Sorry, go ahead.
+[02:01] RECEPTIONIST: No worries.
+[02:02] RECEPTIONIST: You already have an acute visit scheduled with doctor Kelly Noble on Monday, October nineteenth, at nine AM at Pivot Point Orthopedics.
+[02:09] RECEPTIONIST: Would you like to keep this appointment? Or do you wanna reschedule it for a different time? For your ankle, I can't give medical advice. But your provider can help with that at your visit. If your pain is severe, you can't walk or your ankle looks deformed, you should seek care right away.
+[02:27] PATIENT: Okay, I'll keep the appointment on Monday, October nineteenth at nine AM. Thanks for letting me know.
+[02:35] RECEPTIONIST: You're all set for Monday, October nineteenth at nine AM with doctor Kelly Noble.
+[02:40] RECEPTIONIST: If your symptoms get worse, or you have trouble walking, please seek care sooner.
+[02:45] RECEPTIONIST: Is there anything else I can help you with today?
+[02:48] PATIENT: No, that's all. Thanks, bye!
+[02:48] (patient hung up)

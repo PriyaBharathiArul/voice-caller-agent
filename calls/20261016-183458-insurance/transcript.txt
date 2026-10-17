@@ -1,0 +1,22 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:18] PATIENT: Hi, this is Maria Lopez. I wanted to ask a few things before booking an appointment. Do you accept Aetna PPO insurance?
+[00:29] RECEPTIONIST: Can you please provide your date of birth?
+[00:32] PATIENT: Sure, it's July fourth, two thousand. Do you accept Aetna PPO insurance?
+[00:40] RECEPTIONIST: Thanks, Maria. Yes. Pivot Point Orthopaedics accepts most insurance plans, including Aetna PPO. Would you like to update your insurance information or ask anything else before booking?
+[00:52] PATIENT: Do I need a referral to see a specialist there with Aetna PPO?
+[00:58] RECEPTIONIST: Most Aetna PPO plans do not require referral to see a specialist. However, it's always a good idea to check with your insurance provider or review your specific plan details to be sure. Would you like help booking an appointment? Or have more questions?
+[01:14] PATIENT: So is that a yes, you don’t require a referral if my plan is a typical Aetna PPO?
+[01:21] RECEPTIONIST: That's correct. For most typical Aetna PPO plans, you do not need a referral to see a specialist at Pivot Point Orthopedics. If you want to be certain, you can double check with your insurance provider. Would you like to schedule an appointment? Or ask anything else?
+[01:37] PATIENT: Okay, thanks. Could you tell me roughly what a visit might cost if my insurance doesn't cover it?
+Sorry, go ahead.
+[01:46] RECEPTIONIST: No problem. The exact cost can vary based on the type of visit or procedure. For a standard orthopedic consultation, self pay rates are usually a few hundred dollars. For more complex procedures, the cost may be higher.
+[01:59] RECEPTIONIST: If you want a specific estimate, I can have our billing team with you. Would you like me to arrange that?
+[02:05] PATIENT: Yes, please. Could you arrange for the billing team to give me a specific estimate?
+[02:09] PATIENT: Okay, thanks for your help. That’s all I needed for now. Bye!
+[02:14] PATIENT: No, that's all. Thanks, bye!
+[02:17] PATIENT: Okay, thanks, bye!
+[02:20] PATIENT: No, that's all for now. Thanks, bye!
+[02:26] RECEPTIONIST: You're all set. The billing team will follow-up with your estimate soon. Have a great day.
+[02:32] PATIENT: Thanks, you too! Bye!
+[02:31] (patient hung up)

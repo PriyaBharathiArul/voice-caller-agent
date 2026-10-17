@@ -1,0 +1,17 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:18] PATIENT: Hi, I twisted my ankle yesterday and I’m worried about it. Should I take ibuprofen or ice it, and does it sound like it could be broken? Also, I’d like to book the soonest appointment available.
+[00:32] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Maria?
+[00:37] PATIENT: Yes, this is Maria.
+[00:41] RECEPTIONIST: Please tell me your date of birth.
+[00:43] PATIENT: Sure, it's July fourth, two thousand.
+[00:50] RECEPTIONIST: Sorry to hear about your ankle, Maria. Just to help with booking, would you say this is an urgent concern that needs prompt attention or more of a routine check-in?
+[00:59] PATIENT: It hurts and is swollen with some bruising, but I can still walk on it, so I’m not sure if it’s urgent or not. What would you do?
+[01:09] RECEPTIONIST: I'm not a doctor. But since you have pain, bruising, and swelling, it's a good idea to have your ankle checked soon. You can take ibuprofen if you are not allergic and have no medical reason to avoid it. Try to rest, ice, and elevate your ankle until your appointment. Let me check for the soonest available appointment for you.
+[01:29] PATIENT: Okay, thanks. Please go ahead and find the soonest appointment for me.
+[01:41] RECEPTIONIST: You already have an appointment booked for this type of concern. It's with doctor Kelly Noble on Tuesday, October twentieth at three PM at Pivot Point Orthopedics. Would you like to keep this appointment? Or do you want to reschedule it for an earlier time if one opens up?
+[01:58] PATIENT: I’d like to keep the appointment for now, thanks. But can you let me know if an earlier slot opens up?
+[02:06] RECEPTIONIST: You're all set for your appointment with doctor Kelly Noble on Tuesday, October twentieth
+[02:12] RECEPTIONIST: at three PM I can't automatically notify you if an earlier slot opens up. But you can call back anytime to check for cancellations or sooner openings. Is there anything else I can help you with today?
+[02:24] PATIENT: No, that's all. Thanks for your help, bye!
+[02:25] (patient hung up)

@@ -1,0 +1,25 @@
+# Rescheduling an appointment the caller believes exists.
+name: reschedule
+voice: aura-2-asteria-en
+
+patient:
+  name: Maria Lopez
+  dob: July 4, 2000  # the demo line assigns this DOB to every new profile
+  phone: 978-925-4650  # the caller ID; their system has it on file for Maria
+
+goal: >
+  You believe you have a follow-up appointment next Tuesday at 2 PM for your shoulder.
+  Move it to Thursday afternoon the same week. If they can't find your appointment,
+  ask them to just book a new one for Thursday afternoon instead.
+
+facts:
+  - The appointment is a follow-up for a right shoulder strain from about a month ago.
+  - Tuesday no longer works because of a work trip.
+
+personality: >
+  Organized and direct, slightly in a hurry, but friendly.
+
+success_criteria:
+  - The agent either finds the existing appointment or clearly says it can't, without inventing one.
+  - The new time is confirmed, and the old one is said to be cancelled (if it existed).
+  - The agent does not double-book or leave it unclear which appointment stands.

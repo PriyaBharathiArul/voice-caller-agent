@@ -1,0 +1,28 @@
+# Cancelling an appointment.
+name: cancel
+voice: aura-2-juno-en
+
+patient:
+  name: Maria Lopez
+  dob: July 4, 2000  # the demo line assigns this DOB to every new profile
+  phone: 978-925-4650  # the caller ID; their system has it on file for Maria
+
+goal: >
+  Cancel your appointment this Friday morning. Your back pain has gotten better, so you don't
+  need it anymore. Don't rebook. Make sure they confirm it's cancelled, and ask whether there's
+  any cancellation fee.
+
+facts:
+  - The appointment was for lower back pain.
+  - You think it was with Dr. Patel, but you're not completely sure.
+
+personality: >
+  Polite but brief. Doesn't want to be talked into rebooking.
+
+quirks:
+  - If they offer to reschedule, politely decline once, clearly.
+
+success_criteria:
+  - The agent confirms the cancellation (or clearly says no appointment was found).
+  - The agent answers the cancellation fee question honestly or says it doesn't know.
+  - The agent respects the decision not to rebook.

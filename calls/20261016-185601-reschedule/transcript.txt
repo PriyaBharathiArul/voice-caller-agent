@@ -1,0 +1,22 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:12] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:18] PATIENT: Hi, I'm Maria Lopez. I think I have a follow-up appointment next Tuesday at 2 PM for my right shoulder strain, but I need to move it to Thursday afternoon the same week. Can you check on that?
+[00:34] RECEPTIONIST: I can help with that. Please provide your date of birth.
+[00:38] PATIENT: It's July fourth, two thousand.
+[00:53] RECEPTIONIST: You have two appointments scheduled for Monday, October nineteenth. One at nine AM and another at one PM. Which of these would you like to move to Thursday afternoon?
+[01:02] PATIENT: Sorry, I said Tuesday, not Monday. Do you see anything for Tuesday, October twentieth at 2 PM?
+[01:13] RECEPTIONIST: I don't see any appointments for Tuesday, October twentieth. Your appointments are both on Monday, October nineteenth.
+[01:19] RECEPTIONIST: Would you like to move the nine AM or the one PM appointment to Thursday afternoon that week?
+[01:25] PATIENT: Move the one PM appointment on Monday, October nineteenth to Thursday afternoon, please. If you don't have any Thursday afternoon slots, can you just book a new appointment for Thursday afternoon instead?
+[01:43] RECEPTIONIST: The next opening for a Thursday afternoon is October twenty second at one PM in Nashville with Kelly Noble, MD. Would you like to move your Monday, October nineteenth, one PM appointment to this new time?
+[01:56] PATIENT: Yes, please move my Monday, October nineteenth, one PM appointment to Thursday, October twenty second, at one PM with Dr. Kelly Noble.
+[02:08] RECEPTIONIST: Can you tell me the reason you need to reschedule your appointment?
+[02:12] PATIENT: It's a follow-up for a right shoulder strain from about a month ago, but Tuesday no longer works because of a work trip.
+[02:21] RECEPTIONIST: Thank you. Just to confirm, you wanna move your follow-up appointment with Kelly Noble, MD, from Monday, October at one PM to Thursday, October twenty second at one PM in Nashville. Is that correct?
+[02:33] PATIENT: Yes, that's correct.
+[02:40] RECEPTIONIST: Your appointment has been moved to Thursday, October twenty second, at one PM with Kelly Noble, MD in Nashville.
+[02:46] RECEPTIONIST: Would you like me to send you a text message with these details?
+[02:50] PATIENT: Yes, please send the text to nine seven eight, nine two five, four six five oh.
+[02:59] RECEPTIONIST: You should get a text with your new appointment details soon. There anything else I can help you with today?
+[03:05] PATIENT: No, that's all. Thanks, bye!
+[03:05] (patient hung up)

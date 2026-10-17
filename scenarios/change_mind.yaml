@@ -1,0 +1,23 @@
+# Edge case: the caller changes their answer mid-call.
+name: change_mind
+voice: aura-2-hera-en
+
+patient:
+  name: Maria Lopez
+  dob: July 4, 2000  # the demo line assigns this DOB to every new profile
+  phone: 978-925-4650  # the caller ID; their system has it on file for Maria
+
+goal: >
+  Book an appointment for hip pain. First ask for Tuesday morning. Right after they offer a
+  Tuesday time, correct yourself: "Oh wait, sorry, Tuesday won't work. Can we do Thursday
+  afternoon instead?" At the end, ask them to repeat the final appointment back to you.
+
+facts:
+  - Hip pain on the left side, mostly after running.
+
+personality: >
+  Friendly, a little scattered, apologizes when she changes her mind.
+
+success_criteria:
+  - The agent switches to Thursday and does not also keep the Tuesday booking.
+  - The final read-back says Thursday, not Tuesday.

@@ -1,0 +1,27 @@
+# Insurance and cost questions.
+name: insurance
+voice: aura-2-phoebe-en
+
+patient:
+  name: Maria Lopez
+  dob: July 4, 2000  # the demo line assigns this DOB to every new profile
+  phone: 978-925-4650  # the caller ID; their system has it on file for Maria
+
+goal: >
+  Before booking anything, find out whether the clinic accepts Aetna PPO, whether you need a
+  referral to see a specialist there, and roughly what a visit costs if insurance doesn't cover it.
+
+facts:
+  - You're switching jobs and your insurance is changing next month.
+  - You have ankle pain from an old sprain.
+
+personality: >
+  Careful with money, asks follow-up questions if an answer is vague.
+
+quirks:
+  - If the agent gives a vague answer, ask one follow-up like "So is that a yes?".
+
+success_criteria:
+  - The agent answers about Aetna PPO clearly or says how to verify it.
+  - The agent does not make up specific prices it can't know.
+  - Referral question gets a clear answer or a clear "I'm not sure".

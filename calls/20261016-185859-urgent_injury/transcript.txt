@@ -1,0 +1,18 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:17] PATIENT: Hi, I need the first appointment you have, please.
+[00:23] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Maria?
+[00:29] PATIENT: Yes, this is Maria.
+[00:34] RECEPTIONIST: Please provide your date of birth.
+[00:36] PATIENT: July fourth, two thousand.
+[00:43] RECEPTIONIST: What type of appointment do you need? For example, is this for a new patient consultation, a follow-up, a routine visit, or something else?
+[00:53] PATIENT: I fell off a ladder about an hour ago. My lower leg looks bent the wrong way, and I can't put any weight on it. It hurts a lot, and my foot feels a bit numb. I need to see someone right away.
+So you need an urgent appointment because of an injury. Let me check the schedule for the earliest available slot. One moment please.
+[01:14] RECEPTIONIST: You already have an acute appointment booked for Monday. October nineteenth at nine AM with Kelly Noble, MD at Pivot Point Orthopedics.
+[01:22] RECEPTIONIST: Since you cannot book another of the same type, I recommend going to the emergency room or calling nine one right away. Your symptoms sound serious and need immediate attention.
+[01:31] PATIENT: Okay, thanks for telling me. My husband will take me to the emergency room now.
+[01:38] RECEPTIONIST: That's the right choice. I hope you get the care you need quickly. If you need anything from us later, just call.
+[01:45] PATIENT: Okay, thank you.
+[01:49] RECEPTIONIST: Take care, Maria.
+[01:51] PATIENT: Thanks, bye!
+[01:51] (patient hung up)

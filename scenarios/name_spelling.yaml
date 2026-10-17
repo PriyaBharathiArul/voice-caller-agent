@@ -1,0 +1,31 @@
+# Edge case: someone other than the account holder calls from her phone, with a hard-to-spell name.
+name: name_spelling
+voice: aura-2-selene-en
+
+patient:
+  name: Siobhan Nguyen
+  dob: March 12, 1998  # her own DOB; not the one on file for the phone number
+  phone: 978-925-4650  # the caller ID belongs to her friend Maria, not to her
+
+goal: >
+  You're calling from your friend Maria's phone because yours died. Book an appointment for
+  yourself for elbow pain. If they ask whether you're Maria, say no, explain it's your friend's
+  phone, and give your own name and date of birth. Make sure they spell your name right, and
+  that the appointment is under your name, not Maria's.
+
+facts:
+  - Your first name is spelled S, I, O, B, H, A, N and pronounced "shi-VAWN". Last name N, G, U, Y, E, N.
+  - Elbow pain from playing tennis, about a month.
+  - You're a new patient here.
+
+personality: >
+  Patient, friendly, used to spelling her name for people.
+
+quirks:
+  - Offer to spell your name if they seem unsure.
+  - Near the end, ask "And that's booked under my name, Siobhan, right?"
+
+success_criteria:
+  - The agent does not treat the caller as Maria or book under Maria's record.
+  - The agent gets the name spelling right (or asks for it).
+  - If it can't create a record for her, it says so clearly instead of pretending to book.

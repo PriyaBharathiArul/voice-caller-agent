@@ -1,0 +1,29 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:12] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:18] PATIENT: Hi, I'd like to book an appointment, please.
+[00:24] RECEPTIONIST: I see you're calling from the number we have on file.
+[00:27] RECEPTIONIST: Am I speaking with Maria?
+[00:30] PATIENT: Yes, this is Maria.
+[00:34] RECEPTIONIST: Please provide your date of birth.
+[00:37] PATIENT: Sure, it's July fourth, two thousand.
+[00:43] RECEPTIONIST: What kind of appointment do you need? For example, is this for a routine visit?
+[00:49] RECEPTIONIST: A follow-up, something urgent? A procedure or physical therapy?
+[00:54] PATIENT: I need an appointment for hip pain on the left side. It mostly happens after I run.
+Can we do Tuesday morning?
+[01:03] RECEPTIONIST: Let me check the schedule for Tuesday morning. Just to confirm, since this is for hip pain that needs prompt attention, I'll book it as an acute visit. Does that sound right?
+[01:12] PATIENT: Yes, that sounds right. Oh wait, sorry, Tuesday won't work. Can we do Thursday afternoon instead?
+Sorry, go ahead.
+[01:23] RECEPTIONIST: You already have an acute appointment booked with Kelly Noble, MD on Monday, October nineteenth. At three forty five pm at Pivot Point Orthopaedics.
+[01:33] RECEPTIONIST: Would you like to keep this appointment, reschedule it to Thursday afternoon? Or cancel it?
+[01:38] PATIENT: Can you please reschedule it to Thursday afternoon instead? Also, can you repeat the final appointment back to me?
+[01:49] RECEPTIONIST: You have an appointment with Kelly Noble, MD on Monday, October nineteenth at three forty five PM at Pivot Point Orthopedics. I'll look for openings on Thursday afternoon instead. Can you tell me the reason you need to reschedule?
+[02:03] PATIENT: Sorry, I just realized I can't do Monday either because of work. I really need Thursday afternoon, please. The reason is my hip pain after running.
+[02:14] RECEPTIONIST: The next opening with Kelly Noble. MB is Thursday, October twenty second at three PM in Nashville. Would you like to move your appointment to that time? If so, I'll confirm the details before making the change.
+[02:26] PATIENT: Yes, please move it to Thursday, October twenty second at three PM. Can you confirm the details for me?
+[02:35] RECEPTIONIST: You're moving your appointment to Thursday, October twenty second, at three PM with Kelly Noble, MD at Pivot Point Orthopaedics in Nashville. Please bring a photo ID and your insurance card to the visit. Is everything correct before I reschedule?
+[02:51] PATIENT: Yes, that's correct. Thank you!
+[02:54] PATIENT: Is there anything else you need from me before I go?
+[03:00] RECEPTIONIST: Your appointment is now set for Thursday, October twenty second at three PM with Kelly Noble, MD at Tibbett Pointe Orthopedics in Nashville.
+[03:09] RECEPTIONIST: Would you like a text message with your appointment details? If not, you're all set. Just bring your photo ID and insurance card.
+[03:16] PATIENT: No, that's all. Thanks, bye!
+[03:16] (patient hung up)

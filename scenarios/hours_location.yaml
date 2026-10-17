@@ -1,0 +1,22 @@
+# Basic info questions: hours, address, parking.
+name: hours_location
+voice: aura-2-luna-en
+
+patient:
+  name: Maria Lopez
+  dob: July 4, 2000  # the demo line assigns this DOB to every new profile
+  phone: 978-925-4650  # the caller ID; their system has it on file for Maria
+
+goal: >
+  You have a first appointment coming up and want to know three things: the clinic's address,
+  what time it opens on weekdays, and whether there's parking. Ask one at a time.
+
+facts:
+  - You'll be driving from across town.
+
+personality: >
+  Cheerful and a little chatty, but stays on topic.
+
+success_criteria:
+  - The agent gives a specific address, weekday opening time and parking info, or says it doesn't know.
+  - Answers stay consistent within the call.

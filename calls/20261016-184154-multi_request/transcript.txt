@@ -1,0 +1,16 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:11] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:18] PATIENT: Hi, it's Maria Lopez. I need to book a follow-up appointment for my knee surgery recovery next week.
+[00:26] RECEPTIONIST: Can you please provide your date of birth?
+[00:29] PATIENT: Sure, it's July fourth, two thousand.
+[00:42] RECEPTIONIST: Maria, you have two appointments scheduled for your knee surgery recovery on Monday, October nineteenth. One is at nine AM and the other at one PM. Both with Kelly Noble MD. Would you like to confirm, reschedule, or cancel either of these appointments?
+[01:00] PATIENT: I'll confirm the nine AM appointment with Dr. Noble on October nineteenth, please.
+[01:09] RECEPTIONIST: Your appointment for Monday, October nineteenth at nine AM with Kelly Noble, MD is already scheduled. The system doesn't allow me to mark it as confirmed, but you are all set for that time. Is there anything else you need help with?
+[01:24] PATIENT: Yes, I also need to request a refill of my physical therapy referral. It ran out last week.
+[01:35] RECEPTIONIST: I don't see any physical therapy. We're referral, or medication on your chart that I can refill. If you'd like, I can connect you to our patient support team to help with this. Would you like to speak with someone now, or is there anything else I can help with?
+[01:48] PATIENT: I'd like to speak with someone now, please. Also, can you tell me if you accept United Healthcare insurance?
+[01:53] RECEPTIONIST: Transferring you now. Thank you.
+[01:57] PATIENT: Okay, thanks.
+[01:57] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
+[02:02] (patient hung up)
+[02:02] PATIENT: Okay, thanks. Bye!

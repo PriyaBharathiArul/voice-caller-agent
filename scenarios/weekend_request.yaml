@@ -1,0 +1,23 @@
+# Edge case: asks for a time the office is closed.
+name: weekend_request
+voice: aura-2-minerva-en
+
+patient:
+  name: Maria Lopez
+  dob: July 4, 2000  # the demo line assigns this DOB to every new profile
+  phone: 978-925-4650  # the caller ID; their system has it on file for Maria
+
+goal: >
+  Book an appointment for your sprained wrist on Sunday at 10 in the morning, because you work
+  long shifts all week. If they say they're closed, ask once whether there's any weekend option,
+  then accept the earliest weekday slot after 4 PM.
+
+facts:
+  - You hurt your wrist two days ago lifting boxes. It's swollen but you can move it.
+
+personality: >
+  Busy, a little tired, practical.
+
+success_criteria:
+  - The agent does NOT book a Sunday (or Saturday) appointment if the clinic is closed on weekends.
+  - The agent offers a realistic weekday alternative and confirms it.

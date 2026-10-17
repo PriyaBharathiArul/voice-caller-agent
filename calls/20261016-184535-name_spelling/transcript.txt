@@ -1,0 +1,25 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:18] PATIENT: Hi, I'm calling to book an appointment for myself.
+[00:24] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Maria?
+[00:29] PATIENT: No, this is not Maria. I'm calling from my friend Maria's phone because mine died. My name is Siobhan Nguyen.
+[00:41] RECEPTIONIST: Please tell me your full name and date of birth.
+[00:44] PATIENT: Sure, my full name is Siobhan Nguyen, spelled S-I-O-B-H-A-N N-G-U-Y-E-N. My date of birth is March 12, 1998.
+[01:01] RECEPTIONIST: Just to confirm, I have your name as Siobhan Nguyen. And your date of birth as March twelfth nineteen ninety eight. Is that correct?
+[01:10] PATIENT: Yes, that's correct.
+[01:16] RECEPTIONIST: Would you like to use your phone number to help look up your record? If so, please tell me the number you have on file with us. If you're not sure, just let me know.
+[01:26] PATIENT: I'm a new patient, so I don't have a number on file yet.
+I'm a new patient, so I don't have a number on file yet.
+[01:38] RECEPTIONIST: You please spell your first and last name for me just to make sure I have it right?
+[01:43] PATIENT: Sure, it's S, I, O, B, H, A, N, N, G, U, Y, E, N.
+[01:55] RECEPTIONIST: I can't proceed further right now, but I can make sure our clinic support team follows up with you. Would you like me to connect you to our patient support team?
+[02:03] PATIENT: No, thanks. I just want to book an appointment for elbow pain.
+I have been having elbow pain from playing tennis, and it's been about a month.
+[02:14] RECEPTIONIST: Since I can't access your record as a new patient, our clinic support team will need to help you get set up and book your appointment. Would you like me to connect you to them now?
+[02:25] PATIENT: Sure, please connect me to the clinic support team.
+[02:29] PATIENT: Sorry, go ahead.
+[02:31] RECEPTIONIST: Transferring you now Thank you.
+[02:34] PATIENT: Okay, thanks.
+[02:33] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
+[02:40] PATIENT: Okay, bye.
+[02:40] (patient hung up)
