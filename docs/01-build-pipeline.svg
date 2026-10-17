@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" width="960" height="450" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#333"/></marker></defs>
+<rect width="960" height="450" fill="#fff"/>
+<rect x="40" y="30" width="220" height="60" rx="6" fill="#FDECE8" stroke="#333" stroke-width="1.5"/>
+<text x="150.0" y="48.5" text-anchor="middle" font-size="15" font-weight="600" fill="#111">AI receptionist</text>
+<text x="150.0" y="67.5" text-anchor="middle" font-size="12.5" fill="#555">system under test</text>
+<rect x="370" y="30" width="220" height="60" rx="6" fill="#F2F2F2" stroke="#333" stroke-width="1.5"/>
+<text x="480.0" y="48.5" text-anchor="middle" font-size="15" font-weight="600" fill="#111">Twilio</text>
+<text x="480.0" y="67.5" text-anchor="middle" font-size="12.5" fill="#555">phone call (SIP)</text>
+<rect x="700" y="30" width="220" height="60" rx="6" fill="#F2F2F2" stroke="#333" stroke-width="1.5"/>
+<text x="810.0" y="65.0" text-anchor="middle" font-size="15" font-weight="600" fill="#111">LiveKit Cloud</text>
+<path d="M264 60 H366" fill="none" stroke="#333" stroke-width="1.5" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M594 60 H696" fill="none" stroke="#333" stroke-width="1.5" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="370" y="100" width="220" height="24" rx="12" fill="#E7F5EC" stroke="#8CCBA6"/>
+<text x="480" y="117" font-size="12.5" text-anchor="middle" fill="#1F6B43">dialer: only the test number</text>
+<rect x="40" y="175" width="880" height="150" rx="8" fill="none" stroke="#333" stroke-width="1.5"/>
+<text x="56" y="197" font-size="13" text-anchor="start" fill="#555">Caller bot (LiveKit Agents, pipeline mode)</text>
+<rect x="70" y="212" width="180" height="76" rx="6" fill="#EEF0FF" stroke="#333" stroke-width="1.5"/>
+<text x="160.0" y="230.0" text-anchor="middle" font-size="15" font-weight="600" fill="#111">Turn-taking</text>
+<text x="160.0" y="249.0" text-anchor="middle" font-size="12.5" fill="#555">when to reply,</text>
+<text x="160.0" y="265.0" text-anchor="middle" font-size="12.5" fill="#555">handles interruptions</text>
+<rect x="290" y="212" width="180" height="76" rx="6" fill="#EEF0FF" stroke="#333" stroke-width="1.5"/>
+<text x="380.0" y="230.0" text-anchor="middle" font-size="15" font-weight="600" fill="#111">Speech-to-text</text>
+<text x="380.0" y="249.0" text-anchor="middle" font-size="12.5" fill="#555">Deepgram Nova-3,</text>
+<text x="380.0" y="265.0" text-anchor="middle" font-size="12.5" fill="#555">streaming</text>
+<rect x="510" y="212" width="180" height="76" rx="6" fill="#EEF0FF" stroke="#333" stroke-width="1.5"/>
+<text x="600.0" y="230.0" text-anchor="middle" font-size="15" font-weight="600" fill="#111">LLM</text>
+<text x="600.0" y="249.0" text-anchor="middle" font-size="12.5" fill="#555">gpt-4.1-mini,</text>
+<text x="600.0" y="265.0" text-anchor="middle" font-size="12.5" fill="#555">plays the patient</text>
+<rect x="730" y="212" width="180" height="76" rx="6" fill="#EEF0FF" stroke="#333" stroke-width="1.5"/>
+<text x="820.0" y="230.0" text-anchor="middle" font-size="15" font-weight="600" fill="#111">Text-to-speech</text>
+<text x="820.0" y="249.0" text-anchor="middle" font-size="12.5" fill="#555">Deepgram Aura-2,</text>
+<text x="820.0" y="265.0" text-anchor="middle" font-size="12.5" fill="#555">speaks the reply</text>
+<path d="M252 250 H287" fill="none" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M472 250 H507" fill="none" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M692 250 H727" fill="none" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="904" y="314" font-size="12" text-anchor="end" fill="#555">goal: reply within about 1 to 1.5 seconds</text>
+<path d="M810 94 V172" fill="none" stroke="#333" stroke-width="1.5" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="822" y="138" font-size="12.5" text-anchor="start" fill="#555">audio</text>
+<rect x="470" y="360" width="260" height="64" rx="6" fill="#EEF0FF" stroke="#333" stroke-width="1.5"/>
+<text x="600.0" y="380.5" text-anchor="middle" font-size="15" font-weight="600" fill="#111">Patient persona</text>
+<text x="600.0" y="399.5" text-anchor="middle" font-size="12.5" fill="#555">goal + facts from the scenario</text>
+<path d="M600 358 V292" fill="none" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="40" y="360" width="260" height="64" rx="6" fill="#EEF0FF" stroke="#333" stroke-width="1.5"/>
+<text x="170.0" y="380.5" text-anchor="middle" font-size="15" font-weight="600" fill="#111">Recorder</text>
+<text x="170.0" y="399.5" text-anchor="middle" font-size="12.5" fill="#555">both sides, one timeline + transcript</text>
+<path d="M170 327 V358" fill="none" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+</svg>

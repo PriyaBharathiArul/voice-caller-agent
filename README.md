@@ -18,6 +18,14 @@ text-to-speech, over a Twilio SIP trunk. No speech-to-speech models, no hosted v
 > [`dialer.py`](src/patient_caller/dialer.py); there is no flag, env var or scenario field to change it, and
 > [`tests/test_guard.py`](tests/test_guard.py) checks that every other number is refused.
 
+## How it works
+
+![Build pipeline: the caller bot (turn-taking, speech-to-text, LLM, text-to-speech) talks to the AI receptionist over LiveKit Cloud and Twilio, and records both sides](docs/01-build-pipeline.svg)
+
+## How calls are evaluated
+
+![Evaluation loop: scenarios, run calls, record and transcribe, review; bot problems go back to tuning, agent mistakes go to the bug report](docs/02-evaluation-pipeline.svg)
+
 ## Run it
 
 After the one-time setup below, a single command places every scenario's call, one after another:
