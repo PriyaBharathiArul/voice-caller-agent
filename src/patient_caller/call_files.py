@@ -66,15 +66,21 @@ async def save_call(ctx: JobContext) -> None:
 def _transcript(items: list, start: float) -> str:
     # end_call may be refused (receptionist still talking); only the last attempt actually hung up
     hang_ups = [i for i in items if i.type == "function_call" and i.name == "end_call"]
+    # it only hangs up once its goodbye has been said, and that goodbye is added to the history
+    # after the end_call item, so the hang-up line goes last, after the speech that followed it
+    hung_up_at = hang_ups[-1].created_at if hang_ups else None
     lines = []
     for item in items:
-        if hang_ups and item is hang_ups[-1]:
-            lines.append(f"[{_clock(item.created_at - start)}] (patient hung up)")
-        elif item.type == "message" and item.role in SPEAKERS:
-            said_at = (item.metrics or {}).get("started_speaking_at") or item.created_at
+        if item.type == "message" and item.role in SPEAKERS:
+            metrics = item.metrics or {}
+            said_at = metrics.get("started_speaking_at") or item.created_at
             cut = " [interrupted]" if item.interrupted else ""
             text = TOOL_TEXT.sub("", item.text_content or "")
             lines.append(f"[{_clock(said_at - start)}] {SPEAKERS[item.role]}: {text}{cut}")
+            if hung_up_at is not None and item.created_at > hang_ups[-1].created_at:
+                hung_up_at = max(hung_up_at, metrics.get("stopped_speaking_at") or item.created_at)
+    if hung_up_at is not None:
+        lines.append(f"[{_clock(hung_up_at - start)}] (patient hung up)")
     return "\n".join(lines) + "\n"
 
 

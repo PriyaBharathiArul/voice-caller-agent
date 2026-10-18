@@ -36,7 +36,6 @@ Could you please check for the earliest slot after four PM on Thursday the twent
 [03:24] PATIENT: No, that's all. Thanks, bye!
 [03:29] RECEPTIONIST: You're all set.
 [03:31] RECEPTIONIST: Can you do anything else? Just give us a call.
-[03:34] (patient hung up)
 [03:35] RECEPTIONIST: Take care.
 [03:35] PATIENT: Thanks, you too. Bye!
 [03:35] (patient hung up)

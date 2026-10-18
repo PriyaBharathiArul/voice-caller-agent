@@ -17,5 +17,5 @@ No, thanks. I don't want to reschedule.
 [01:38] RECEPTIONIST: Transferring you now. Thank you.
 [01:40] PATIENT: Okay, thanks.
 [01:42] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
-[01:47] (patient hung up)
 [01:47] PATIENT: Okay, thanks. Bye!
+[01:49] (patient hung up)

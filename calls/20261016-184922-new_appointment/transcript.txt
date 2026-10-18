@@ -17,5 +17,5 @@
 [02:09] RECEPTIONIST: Would you like me to do that?
 [02:12] PATIENT: Yes, please have them review it and get back to me. Meanwhile, can I still try to book a new appointment for next week? Ideally Tuesday or Wednesday morning before eleven?
 [02:30] RECEPTIONIST: I've let our clinic support team know about possible appointment error. And they'll follow-up with you as soon as they can. Right now, I can't book a new appointment of the same type until this is sorted out. Once the team reviews your case, they'll help you schedule for your preferred time. Is there anything else I can help with today?
-[02:48] (patient hung up)
 [02:48] PATIENT: Okay, thanks. Bye!
+[02:51] (patient hung up)

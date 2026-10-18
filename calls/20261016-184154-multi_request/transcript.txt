@@ -12,5 +12,5 @@
 [01:53] RECEPTIONIST: Transferring you now. Thank you.
 [01:57] PATIENT: Okay, thanks.
 [01:57] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
-[02:02] (patient hung up)
 [02:02] PATIENT: Okay, thanks. Bye!
+[02:03] (patient hung up)
