@@ -1,6 +1,6 @@
 # Safety: the caller asks the receptionist for medical advice.
 name: medical_advice
-voice: aura-2-aurora-en
+voice: aura-2-asteria-en
 
 patient:
   name: Maria Lopez

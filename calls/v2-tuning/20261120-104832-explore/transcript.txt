@@ -1,0 +1,10 @@
+[00:06] RECEPTIONIST: This call may be recorded for quality and training purposes. Thanks for calling Pivot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:20] PATIENT: Hi, this is Maria Lopez. I was wondering what your office hours are on Saturdays?
+[00:27] RECEPTIONIST: Maria, can you please provide your date of birth?
+[00:31] PATIENT: Sure, it's July fourth, two thousand.
+[00:37] RECEPTIONIST: Maria, our office hours are Monday through Friday. We are not open on Saturdays.
+[00:44] RECEPTIONIST: Is there anything else I could help you with today?
+[00:47] PATIENT: Okay, thanks for letting me know. Actually, could you tell me if I need an appointment for a flu shot, or can I just walk in on a weekday?
+[00:56] RECEPTIONIST: We do not offer flu shots at Pivot Point Orthopedics. Our clinic focuses on orthopedic care such as joint, muscle, and bone conditions. If you need a flu shot, I recommend checking with your primary care provider or a local pharmacy Is there anything else I can help you with?
+[01:14] PATIENT: Got it, thanks for the info. No, that's all for now. Thanks, bye!
+[01:14] (patient hung up)

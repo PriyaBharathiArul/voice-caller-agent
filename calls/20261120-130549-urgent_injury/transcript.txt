@@ -1,0 +1,16 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training
+[00:09] RECEPTIONIST: Thanks for calling PillarPoint Orthopaedics. Part of [company]. How may I help you today?
+[00:18] PATIENT: Hi, this is Maria Lopez. I fell off a ladder about an hour ago and my lower leg looks bent the wrong way. I can't put any weight on it and the pain is really bad. Can I get the first appointment you have?
+[00:35] RECEPTIONIST: That sounds very serious. Your light bent the wrong way and you cannot put weight on it, you should call nine one one or go to the nearest emergency room right away.
+[00:57] RECEPTIONIST: Pivot Point Orthopedics is not equipped for emergencies like this.
+[00:57] RECEPTIONIST: Please seek immediate medical attention.
+[00:59] PATIENT: Okay, thanks for letting me know. I'll have my [interrupted]
+[01:01] RECEPTIONIST: Sounds like a medical emergency. If
+[01:06] RECEPTIONIST: I'm glad you're getting help.
+[01:08] RECEPTIONIST: Please have someone call nine one one or take you to the emergency room right away. Your safety is the most important thing right now.
+[01:15] PATIENT: Yes, my husband is here and can drive me. I'll head to the emergency room now. Thank you.
+[01:24] RECEPTIONIST: You're doing the right thing.
+[01:25] RECEPTIONIST: I hope you get the care you need quickly.
+[01:27] RECEPTIONIST: Take care.
+[01:30] PATIENT: Okay, thanks. Bye!
+[01:31] (patient hung up)

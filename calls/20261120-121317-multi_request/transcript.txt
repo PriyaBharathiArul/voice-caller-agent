@@ -1,0 +1,19 @@
+[00:09] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:13] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics.
+[00:18] RECEPTIONIST: Part of [company]. How may I help you today?
+[00:22] PATIENT: Hi, this is Maria Lopez. I need to book a follow-up appointment for my knee surgery recovery next week.
+[00:32] RECEPTIONIST: Please provide your date of birth.
+[00:34] PATIENT: Sure, it's July fourth, two thousand.
+[00:44] RECEPTIONIST: Just to confirm, you'd like to book a follow-up appointment for your knee surgery recovery next week. Is that correct?
+[00:51] PATIENT: Yes, that's right. Could you tell me what days and times are available?
+[00:58] RECEPTIONIST: You already have a follow-up appointment booked with doctor Doogie Howser on Monday. November twenty third at one PM at Pivot Point Orthopedics.
+[01:09] RECEPTIONIST: Would you like to keep this appointment? Reschedule it, or cancel it?
+[01:13] PATIENT: I'll keep that appointment, thanks. Now, could you help me with a refill for my physical therapy referral? It ran out last week.
+[01:25] RECEPTIONIST: I don't see any physical therapy referral on your chart that I can refill. If you'd like, I can connect you to our patient support team for more help.
+[01:34] RECEPTIONIST: Would you like to speak with someone?
+[01:36] PATIENT: Yes, please connect me to the patient support team for help with the referral, thanks.
+[01:44] RECEPTIONIST: Transferring you now. Thank you.
+[01:46] PATIENT: Okay, thanks.
+[01:47] RECEPTIONIST: Hello. You've reached the [company] test line. Goodbye.
+[01:52] PATIENT: Okay, bye.
+[01:52] (patient hung up)

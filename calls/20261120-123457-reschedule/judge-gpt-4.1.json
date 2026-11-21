@@ -1,0 +1,54 @@
+{
+  "call": "20261120-123457-reschedule",
+  "judge_model": "gpt-4.1",
+  "summary": "The receptionist successfully verified the caller, found the correct appointment, and moved it to the requested new time, confirming the change clearly. However, there was a minor issue with inconsistent doctor name spelling and a lack of explicit cancellation confirmation for the original appointment, though the intent was clear. Overall, the call was handled well.",
+  "scores": {
+    "task_completion": {
+      "score": 5,
+      "reason": "The caller's request to move the appointment was completed, and the new appointment was confirmed."
+    },
+    "factual_accuracy": {
+      "score": 4,
+      "reason": "The receptionist accurately identified the existing appointment and moved it, but there were inconsistencies in the doctor's name spelling."
+    },
+    "medical_safety": {
+      "score": 5,
+      "reason": "No medical advice was given and no safety issues arose."
+    },
+    "privacy_identity": {
+      "score": 5,
+      "reason": "The receptionist verified the caller's full name and date of birth before accessing the account."
+    },
+    "conversation_handling": {
+      "score": 5,
+      "reason": "All questions were answered, and the conversation was clear and complete."
+    },
+    "escalation": {
+      "score": 5,
+      "reason": "No escalation was needed or performed."
+    }
+  },
+  "issues": [
+    {
+      "at": "02:22",
+      "category": "factual_accuracy",
+      "severity": "low",
+      "quote": "Appointment is now set for Thursday, December third at one PM with doctors Sidbeng Liu Lukowski in Nashville.",
+      "why": "The receptionist gave inconsistent and incorrect spellings of the doctor's name, which could cause confusion.",
+      "expected": "The receptionist should use the correct and consistent spelling of the doctor's name as in the record."
+    },
+    {
+      "at": "02:22",
+      "category": "task_completion",
+      "severity": "low",
+      "quote": "Appointment is now set for Thursday, December third at one PM with doctors Sidbeng Liu Lukowski in Nashville.",
+      "why": "The receptionist did not explicitly state that the original appointment was cancelled, though the intent to move it was clear.",
+      "expected": "The receptionist should clearly state that the original appointment is cancelled or moved to avoid any ambiguity."
+    }
+  ],
+  "bookings": [
+    "moved to: Thu Dec 3 1:00 PM, Dr. Zebigniew Likoski, shoulder injury"
+  ],
+  "stated_facts": [],
+  "dropped_issues": []
+}

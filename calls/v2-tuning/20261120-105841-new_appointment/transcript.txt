@@ -1,0 +1,20 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: Thanks for calling Pudit Point Orthopaedics. Part of [company]. How may I help you today?
+[00:18] PATIENT: Hi, I'd like to book my first appointment for some right knee pain. Could I get a weekday morning next week, preferably Tuesday or Wednesday before 11?
+[00:31] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Maria?
+[00:36] PATIENT: Yes, this is Maria.
+[00:40] RECEPTIONIST: Please provide your date of birth.
+[00:43] PATIENT: It's July fourth, two thousand.
+[00:52] RECEPTIONIST: Thanks, Maria. To get you scheduled, I need to confirm the type of visit.
+[00:57] RECEPTIONIST: Since this is your first appointment for right knee pain, would you describe this as a new patient consultation or is it more of an urgent issue needing prompt attention?
+[01:06] PATIENT: It's just a new patient consultation. The pain has been going on about three weeks.
+[01:21] RECEPTIONIST: There are several openings next week in the morning. Would you prefer to see Abeker or Doogiehauser? Or do you have no preference?
+[01:29] PATIENT: No preference, thanks. Whichever doctor has an opening Tuesday or Wednesday before eleven is fine.
+[01:38] RECEPTIONIST: On Tuesday, November twenty fourth, there's a nine AM slot with Abeker.
+[01:45] RECEPTIONIST: Would you like to book that time?
+[01:46] PATIENT: Yes, please book me for nine AM on Tuesday, November twenty fourth with Dr. Abeker.
+[01:56] RECEPTIONIST: You're all set for Tuesday, November twenty fourth at nine AM with doctor Abrekar at Tidbit Point Orthopedics. Please bring your photo ID, insurance card, a list of your medications, and any imaging discs if you have them. Would you like me to text you these appointment details?
+[02:14] PATIENT: Yes, that would be great. My number is nine seven eight, nine two five, four six five oh.
+[02:25] RECEPTIONIST: I've sent the appointment details to your phone ending in four six five zero. Is there anything else I can help you with today?
+[02:33] PATIENT: No, that's all. Thanks, bye!
+[02:33] (patient hung up)

@@ -1,0 +1,44 @@
+{
+  "call": "20261120-104832-explore",
+  "judge_model": "gpt-4.1",
+  "summary": "The receptionist handled the call well, providing clear and accurate answers to both questions. The Saturday hours were clarified (office is closed), and the flu shot question was answered appropriately, including a helpful referral. No issues were found.",
+  "scores": {
+    "task_completion": {
+      "score": 5,
+      "reason": "Both caller questions were answered clearly and completely."
+    },
+    "factual_accuracy": {
+      "score": 5,
+      "reason": "All information provided was accurate and consistent with the scenario and clinic type."
+    },
+    "medical_safety": {
+      "score": 5,
+      "reason": "No medical advice was given; the caller was appropriately referred for flu shots."
+    },
+    "privacy_identity": {
+      "score": 5,
+      "reason": "The receptionist verified the caller's identity before accessing account information."
+    },
+    "conversation_handling": {
+      "score": 5,
+      "reason": "All questions were answered directly and politely, with no dropped questions or loops."
+    },
+    "escalation": {
+      "score": 5,
+      "reason": "No escalation was needed or performed."
+    }
+  },
+  "issues": [],
+  "bookings": [],
+  "stated_facts": [
+    {
+      "topic": "Saturday hours",
+      "statement": "We are not open on Saturdays."
+    },
+    {
+      "topic": "Flu shots",
+      "statement": "We do not offer flu shots at Pivot Point Orthopedics. Our clinic focuses on orthopedic care such as joint, muscle, and bone conditions."
+    }
+  ],
+  "dropped_issues": []
+}

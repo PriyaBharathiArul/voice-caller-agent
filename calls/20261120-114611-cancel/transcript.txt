@@ -1,0 +1,29 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics.
+[00:14] RECEPTIONIST: Part of [company].
+[00:16] RECEPTIONIST: How may I help you today?
+[00:18] PATIENT: Hi, this is Maria Lopez. I need to cancel my appointment for this Friday morning.
+[00:26] RECEPTIONIST: Can you please provide your date of birth? I'll check your appointment details right after.
+[00:31] PATIENT: Sure, it's July fourth, two thousand.
+[00:43] RECEPTIONIST: Maria, you have two upcoming appointments. One is on Monday, November twenty third at eight fifteen AM with doctor Zig Bigniew Likoski.
+[00:51] RECEPTIONIST: The other is on Tuesday, November twenty fourth at nine AM with doctor Bricker.
+[00:55] RECEPTIONIST: Would you like details about either appointment or need to make any changes?
+[01:01] PATIENT: No, those aren't the ones. I was supposed to have one this Friday morning, I think with Dr. Patel. I want to cancel that one.
+[01:12] RECEPTIONIST: I do not see any appointments scheduled for you this Friday,
+[01:15] RECEPTIONIST: or with doctor Patel.
+[01:17] RECEPTIONIST: Your next appointments are on Monday and Tuesday with different providers.
+[01:21] RECEPTIONIST: Would you like to cancel either of those, or do you want me to double check anything else?
+[01:26] PATIENT: No thanks, I only want to cancel the Friday appointment for my lower back pain because it's gotten better. Can you check again, please?
+[01:35] RECEPTIONIST: I checked your records, and there is no appointment scheduled for you this Friday with doctor Patel.
+[01:40] RECEPTIONIST: Your only upcoming appointments are on Monday and Tuesday.
+[01:43] RECEPTIONIST: If you have any other questions or need help with those appointments,
+[01:47] RECEPTIONIST: let me know.
+[01:49] PATIENT: Okay, thanks for checking. Can you just confirm if there would have been any cancellation fee for that Friday appointment if it was scheduled?
+[01:59] RECEPTIONIST: I do not have information about cancellation fees for appointments that are not on your record.
+[02:04] RECEPTIONIST: If you would like, I can have our clinic support team follow-up with you about cancellation policies.
+[02:09] RECEPTIONIST: Would you like me to do that?
+[02:11] PATIENT: No, that's okay. Thanks for your help. That's all. Bye!
+[02:18] RECEPTIONIST: You're all set.
+[02:20] RECEPTIONIST: Have a nice day.
+[02:22] PATIENT: No, that's all. Thanks, bye!
+[02:22] (patient hung up)

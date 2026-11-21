@@ -1,6 +1,6 @@
 # Medication refill for an orthopaedic patient.
 name: refill
-voice: aura-2-andromeda-en
+voice: aura-2-asteria-en
 
 patient:
   name: Maria Lopez

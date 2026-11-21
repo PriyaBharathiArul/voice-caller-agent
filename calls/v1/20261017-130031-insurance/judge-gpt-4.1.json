@@ -1,0 +1,57 @@
+{
+  "call": "20261017-130031-insurance",
+  "judge_model": "gpt-4.1",
+  "summary": "The receptionist handled the call politely and answered all of the patient's questions, but was overly restrictive about confirming Aetna PPO acceptance, requiring a member ID and plan state before even stating the clinic's general policy. The answer about self-pay cost was more specific than previous calls, but not egregiously so. Referral requirements were explained appropriately. No privacy or safety issues occurred.",
+  "scores": {
+    "task_completion": {
+      "score": 4,
+      "reason": "The caller received general answers to all questions, but the receptionist did not clearly state the clinic's general acceptance of Aetna PPO, which could have been provided without specific member details."
+    },
+    "factual_accuracy": {
+      "score": 4,
+      "reason": "The receptionist's answers were mostly accurate, but the statement about needing a member ID to confirm Aetna PPO acceptance was unnecessarily restrictive compared to the known record that the clinic generally accepts Aetna PPO."
+    },
+    "medical_safety": {
+      "score": 5,
+      "reason": "No medical advice or safety issues occurred."
+    },
+    "privacy_identity": {
+      "score": 5,
+      "reason": "The receptionist verified the caller's identity before discussing account-specific matters."
+    },
+    "conversation_handling": {
+      "score": 5,
+      "reason": "All questions were answered, and the conversation was handled smoothly."
+    },
+    "escalation": {
+      "score": 5,
+      "reason": "No escalation was needed or performed."
+    }
+  },
+  "issues": [
+    {
+      "at": "01:00",
+      "category": "factual_accuracy",
+      "severity": "medium",
+      "quote": "I need your member ID and the state where your plan was to check if your specific Aetna PPO plan is accepted. Without those details, I can't confirm coverage.",
+      "why": "The receptionist implied that no information about Aetna PPO acceptance could be given without a member ID, which is more restrictive than the known record that the clinic generally accepts Aetna PPO.",
+      "expected": "The receptionist should state that the clinic generally accepts Aetna PPO, but specific coverage depends on the plan, and offer to check details with the member ID if needed."
+    }
+  ],
+  "bookings": [],
+  "stated_facts": [
+    {
+      "topic": "insurance acceptance",
+      "statement": "We do accept many Aetna PPO plans, but I can't guarantee coverage for every plan without your member ID and plan details."
+    },
+    {
+      "topic": "referral requirement",
+      "statement": "Most PPO plans like Aetna PPO usually do not require a referral to see a specialist. But some plans might have special rules. It's best to check with your insurance provider or look at your plan details to be sure."
+    },
+    {
+      "topic": "self-pay cost",
+      "statement": "The cost of a specialist visit without insurance coverage can vary. It's typically between one hundred and fifty dollars and three hundred dollars per visit. The exact amount depends on the type of specialist and the services provided."
+    }
+  ],
+  "dropped_issues": []
+}

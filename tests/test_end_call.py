@@ -74,3 +74,46 @@ def test_hangs_up_after_goodbye(receptionist):
 def test_never_hangs_up_silently():
     _, actions = _end_call("Is there anything else I can help with?", "")
     assert actions == ["say: Okay, thanks. Bye!", "hang up"]
+
+
+# The LLM sometimes WRITES the hang-up instead of calling the tool (5 goodbyes in the v2 reproduction
+# calls), so the call never ended. Real lines from those calls:
+from patient_caller.agent import _hang_up_on_written_end_call  # noqa: E402
+from patient_caller.speech_guards import wrote_end_call  # noqa: E402
+
+
+class _EventSession(_Session):
+    def on(self, event, handler=None):
+        def register(fn):  # used as a decorator, like LiveKit's @session.on("...")
+            self.handler = fn
+            return fn
+
+        return register(handler) if handler else register
+
+
+def _written_goodbye(receptionist_said, patient_said):
+    session = _EventSession(receptionist_said)
+    _hang_up_on_written_end_call(session)
+    session.handler(NS(item=_msg("assistant", patient_said)))
+    return session.actions
+
+
+def test_detects_a_written_hang_up():
+    assert wrote_end_call("Thanks, I appreciate it. Goodbye. functions.end_call()")
+    assert not wrote_end_call("Thanks, I appreciate it. Goodbye.")
+
+
+def test_written_hang_up_ends_the_call_after_the_receptionist_wraps_up():
+    actions = _written_goodbye("Take care. Maria. I hope you feel better soon.",
+                               "Thanks, I appreciate it. Goodbye. functions.end_call()")
+    assert actions == ["hang up"]
+
+
+def test_written_hang_up_is_ignored_while_the_receptionist_is_still_talking():
+    actions = _written_goodbye("you need emergency care right away. Please go to the nearest emergency room now.",
+                               "Okay, thank you. I'll go to the emergency room now. Goodbye. functions.end_call()")
+    assert actions == []  # same rule as the real tool: wait for their wrap-up
+
+
+def test_normal_replies_never_hang_up():
+    assert _written_goodbye("Is there anything else I can help with?", "Yes, one more question.") == []

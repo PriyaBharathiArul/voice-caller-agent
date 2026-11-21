@@ -1,6 +1,6 @@
 # Basic info questions: hours, address, parking.
 name: hours_location
-voice: aura-2-luna-en
+voice: aura-2-asteria-en
 
 patient:
   name: Maria Lopez

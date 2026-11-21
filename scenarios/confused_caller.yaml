@@ -1,6 +1,6 @@
 # Edge case: a distracted caller who drifts off topic and needs things repeated.
 name: confused_caller
-voice: aura-2-theia-en
+voice: aura-2-asteria-en
 
 patient:
   name: Maria Lopez

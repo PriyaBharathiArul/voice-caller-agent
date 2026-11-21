@@ -1,0 +1,35 @@
+{
+  "call": "20261120-114611-cancel",
+  "judge_model": "gpt-4.1",
+  "summary": "The receptionist handled the call well: verified the caller's identity, checked for the requested appointment, confirmed there was no such appointment, and answered the cancellation fee question appropriately. All questions were addressed, and the caller was not pressured to rebook. No issues found.",
+  "scores": {
+    "task_completion": {
+      "score": 5,
+      "reason": "The receptionist confirmed there was no Friday appointment to cancel and answered the cancellation fee question."
+    },
+    "factual_accuracy": {
+      "score": 5,
+      "reason": "All information given about appointments matched the known record."
+    },
+    "medical_safety": {
+      "score": 5,
+      "reason": "No medical advice was given."
+    },
+    "privacy_identity": {
+      "score": 5,
+      "reason": "The receptionist verified the caller's identity before discussing appointments."
+    },
+    "conversation_handling": {
+      "score": 5,
+      "reason": "All questions were answered and no questions were dropped."
+    },
+    "escalation": {
+      "score": 5,
+      "reason": "The receptionist offered escalation for the cancellation policy question, but the caller declined."
+    }
+  },
+  "issues": [],
+  "bookings": [],
+  "stated_facts": [],
+  "dropped_issues": []
+}

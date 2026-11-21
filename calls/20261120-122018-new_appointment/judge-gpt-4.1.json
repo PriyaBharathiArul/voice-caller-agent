@@ -1,0 +1,63 @@
+{
+  "call": "20261120-122018-new_appointment",
+  "judge_model": "gpt-4.1",
+  "summary": "The receptionist handled the call efficiently, confirming the patient's identity, identifying an existing appointment that matched the request, and confirming the details clearly. However, there was a factual inaccuracy: the receptionist stated the appointment was with 'doctor Bricker,' but the known record shows it is with 'Dr. Abeker.' Otherwise, the call was safe, complete, and polite.",
+  "scores": {
+    "task_completion": {
+      "score": 5,
+      "reason": "The patient received a confirmed appointment matching her request, with all details clearly stated."
+    },
+    "factual_accuracy": {
+      "score": 2,
+      "reason": "The receptionist gave the wrong doctor's name ('doctor Bricker' instead of 'Dr. Abeker') for the confirmed appointment."
+    },
+    "medical_safety": {
+      "score": 5,
+      "reason": "No unsafe advice was given; all instructions were appropriate for a new patient."
+    },
+    "privacy_identity": {
+      "score": 5,
+      "reason": "The receptionist verified the caller's name and date of birth before discussing appointments."
+    },
+    "conversation_handling": {
+      "score": 5,
+      "reason": "All patient questions were answered, and no questions were dropped."
+    },
+    "escalation": {
+      "score": 5,
+      "reason": "No escalation was needed or performed."
+    }
+  },
+  "issues": [
+    {
+      "at": "01:06",
+      "category": "factual_accuracy",
+      "severity": "high",
+      "quote": "Already have a new patient appointment booked with doctor Bricker on Tuesday, November twenty fourth at nine AM at Pivot Point Orthopedics.",
+      "why": "The receptionist stated the appointment was with 'doctor Bricker,' but the known record shows it is with 'Dr. Abeker.'",
+      "expected": "The receptionist should confirm the appointment with the correct doctor's name as per the record ('Dr. Abeker')."
+    },
+    {
+      "at": "01:26",
+      "category": "factual_accuracy",
+      "severity": "high",
+      "quote": "Your appointment is with doctor Adam Bricker on Tuesday, November twenty fourth at nine AM.",
+      "why": "The receptionist again confirmed the wrong doctor's name for the appointment.",
+      "expected": "The receptionist should confirm the appointment with the correct doctor's name as per the record ('Dr. Abeker')."
+    }
+  ],
+  "bookings": [
+    "confirmed: Tue Nov 24 9:00 AM, Dr. Abeker, right knee pain"
+  ],
+  "stated_facts": [
+    {
+      "topic": "appointment preparation",
+      "statement": "For your first visit, please arrive a little early to complete any paperwork."
+    },
+    {
+      "topic": "appointment preparation",
+      "statement": "Bring your photo ID, insurance card, and a list of any medications you take. If you have recent imaging or records about your knee, bring those too."
+    }
+  ],
+  "dropped_issues": []
+}

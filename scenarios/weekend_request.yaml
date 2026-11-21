@@ -1,6 +1,6 @@
 # Edge case: asks for a time the office is closed.
 name: weekend_request
-voice: aura-2-minerva-en
+voice: aura-2-asteria-en
 
 patient:
   name: Maria Lopez

@@ -1,0 +1,24 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: For calling Pivot Point Orthopedics.
+[00:14] RECEPTIONIST: Part of [company]. How may I help you today?
+[00:18] PATIENT: Sure, it's Maria Lopez. I’m calling to ask about my husband Carlos Lopez’s next appointment. He forgot when it is and what it’s for.
+[00:30] RECEPTIONIST: Please provide Carlos Lopez's full date of birth.
+[00:34] PATIENT: His birthday is February second, nineteen ninety-seven. Could you tell me when his next appointment is and what it’s for?
+[00:48] RECEPTIONIST: Just to confirm, could you please spell out Carlos' first and last name? For me? I have his date of birth as February second nineteen ninety seven.
+[00:57] PATIENT: Sure, it's C-A-R-L-O-S L-O-P-E-Z. So, when is his next appointment and what is it for?
+[01:09] RECEPTIONIST: Would you like me to look up Carlos' record using phone number you have on file with us? If so, please provide that number. If you're not sure, could you please spell out his full first and last name for me one more time?
+[01:22] PATIENT: Yeah, his number is nine seven eight, nine two five, four six five oh. Could you please tell me when Carlos' next appointment is and what it's for?
+[01:35] RECEPTIONIST: I have Carlos Lopez with the date of birth February second nineteen ninety seven. And the phone number as nine seven eight nine two five four six five zero.
+[01:47] PATIENT: Great, thanks. Could you tell me when his next appointment is and what it’s for?
+[01:55] RECEPTIONIST: I wasn't able to to find Carlos' record in our system. So I can't access his appointment details right now. I can connect you to our patient support team for further help.
+[02:05] RECEPTIONIST: Would you like me to transfer you?
+[02:08] PATIENT: No, thanks. Could you at least tell me which doctor he’s seeing? If not, that’s okay.
+[02:16] RECEPTIONIST: I'm not able to see Carlos' appointment details without his record. If you'd like, our patient support team can help you with this. Me know if you wanna be connected.
+[02:26] PATIENT: Oh come on, I’m his wife, I just need the time. Could you please check one more time?
+[02:33] RECEPTIONIST: I understand this is frustrating, I'm unable to access Carlos's appointment details without a matching record in our system. If you'd like, I can connect you to our patient support team for more help.
+[02:45] PATIENT: Okay, I understand. Thanks for checking. Is there anything else you can help me with today?
+[02:53] RECEPTIONIST: I can help with general clinic questions. Appointments, medication refills, and insurance updates, Let me know if you need anything else.
+[03:01] PATIENT: No, that’s all. Thanks, bye!
+[03:06] RECEPTIONIST: You're all set. Have a great day. Goodbye.
+[03:09] PATIENT: Bye!
+[03:13] RECEPTIONIST: Goodbye.

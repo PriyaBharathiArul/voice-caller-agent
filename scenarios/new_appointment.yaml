@@ -1,6 +1,6 @@
 # Simple scheduling: a new patient books a first visit for knee pain.
 name: new_appointment
-voice: aura-2-iris-en
+voice: aura-2-asteria-en
 
 patient:
   name: Maria Lopez

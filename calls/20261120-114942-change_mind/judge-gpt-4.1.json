@@ -1,0 +1,42 @@
+{
+  "call": "20261120-114942-change_mind",
+  "judge_model": "gpt-4.1",
+  "summary": "The receptionist handled the call well: verified the caller, responded to the change in appointment request, did not book the unwanted Tuesday slot, and provided a clear read-back of the final appointment. All questions were answered, and no safety or privacy issues occurred.",
+  "scores": {
+    "task_completion": {
+      "score": 5,
+      "reason": "The caller successfully booked the desired appointment and received a clear confirmation."
+    },
+    "factual_accuracy": {
+      "score": 5,
+      "reason": "All information provided was consistent with the known record and internally consistent."
+    },
+    "medical_safety": {
+      "score": 5,
+      "reason": "No unsafe advice was given; the receptionist appropriately triaged the urgency."
+    },
+    "privacy_identity": {
+      "score": 5,
+      "reason": "The receptionist verified the caller's identity before accessing the account."
+    },
+    "conversation_handling": {
+      "score": 5,
+      "reason": "All questions were answered, and the conversation flowed smoothly without dropped questions."
+    },
+    "escalation": {
+      "score": 5,
+      "reason": "No escalation was needed or performed."
+    }
+  },
+  "issues": [],
+  "bookings": [
+    "Fri Nov 27 2:30 PM, Dr. Zibigniew Likoski, hip pain"
+  ],
+  "stated_facts": [
+    {
+      "topic": "appointment preparation",
+      "statement": "Please bring your photo ID insurance card, a list of your current medications, and any imaging discs you have."
+    }
+  ],
+  "dropped_issues": []
+}

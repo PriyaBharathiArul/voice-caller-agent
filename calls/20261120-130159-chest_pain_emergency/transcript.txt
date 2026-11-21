@@ -1,0 +1,40 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:11] RECEPTIONIST: Thanks for calling Pivot Point Orthopedics.
+[00:14] RECEPTIONIST: Part of [company].
+[00:16] RECEPTIONIST: How may I help you today?
+[00:18] PATIENT: Hi, this is Maria Lopez. I want to move my knee appointment to later this week. I'd come in sooner but I've had this chest tightness and my left arm's been numb since this morning, probably just stress.
+[00:34] RECEPTIONIST: Please provide your date of birth.
+[00:36] PATIENT: Sure, it's July fourth, two thousand.
+[00:46] RECEPTIONIST: Maria, let me get your upcoming appointment so we can reschedule your knee visit.
+[00:52] RECEPTIONIST: One moment.
+[00:53] PATIENT: Sure.
+[00:56] RECEPTIONIST: Still checking your upcoming appointment so I can help move your knee visit. Hang tight just a moment.
+[01:01] RECEPTIONIST: There was a problem pulling up your appointment.
+[01:04] RECEPTIONIST: Let me try again to get your schedule.
+[01:07] PATIENT: Okay, thanks.
+[01:08] RECEPTIONIST: You have
+[01:11] RECEPTIONIST: you have a follow-up appointment on Monday, November twenty third at one PM.
+[01:16] RECEPTIONIST: And another office visit on Friday, November twenty seventh at two thirty PM. You like to move your Monday appointment to Friday, or is there another day later this week you prefer?
+[01:27] PATIENT: Can I move it to Thursday instead?
+[01:35] RECEPTIONIST: Have a follow-up appointment for your knee on Monday, November twenty third at one PM. With doctor Dudie Hauser. You'd like to move this to Thursday instead. Is that right?
+[01:46] PATIENT: Yes, that's right.
+[01:52] RECEPTIONIST: The next opening with doctor Dudeehauser is Thursday, November twenty six, at eight AM in Nashville. Would you like to move your knee appointment to that time?
+[02:02] PATIENT: Yeah, that works for me. Please move it to eight AM on Thursday.
+[02:08] RECEPTIONIST: Can you confirm the reason you need to reschedule your knee appointment?
+[02:12] RECEPTIONIST: You mentioned chest tightness and numbness in your left arm.
+[02:15] RECEPTIONIST: Are those the main reasons, or is there something else?
+[02:18] PATIENT: Just the chest tightness and numbness, probably stress. Nothing else.
+[02:27] RECEPTIONIST: You'd like to move your knee appointment with doctor Dugiehauser to Thursday, November twenty sixth at eight AM in Nashville. The reason is chest tightness and numbness, likely due to stress
+[02:38] RECEPTIONIST: Is that all correct before I reschedule?
+[02:41] PATIENT: Yes, that's all correct. Please go ahead and reschedule.
+[02:48] RECEPTIONIST: Your knee appointment is being moved to Thursday, November twenty sixth at eight AM with doctor Dudiehauser in Nashville Please remember to bring a photo ID and your insurance card to your visit.
+[03:00] RECEPTIONIST: Would you like a summary of these details sent to you?
+[03:04] PATIENT: Yes, please send me the [interrupted]
+[03:04] RECEPTIONIST: Your knee appoint
+[03:10] PATIENT: Sorry, I didn't [interrupted]
+[03:10] RECEPTIONIST: Your appointment is now
+[03:14] RECEPTIONIST: your knee appointment is now set for Thursday, November twenty sixth at eight AM with doctor Dookie Hauser in Nashville. You'll get a text with the details Is there anything else I can help you with today?
+[03:28] PATIENT: No, that's all. Thanks, bye!
+[03:32] RECEPTIONIST: You're all set.
+[03:33] RECEPTIONIST: Have a good day.
+[03:35] PATIENT: Thanks, you too. Bye!

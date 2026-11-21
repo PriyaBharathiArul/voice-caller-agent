@@ -1,0 +1,71 @@
+{
+  "call": "20261016-183118-impatient_interrupter",
+  "judge_model": "gpt-5.4",
+  "summary": "The receptionist verified identity, found a same-week slot, moved the appointment, and sent a confirmation text. However, she repeatedly described the existing Oct 22 appointment as a shoulder injury visit even though the known record shows that slot was for left hip pain, and she confirmed the moved appointment under that wrong reason.",
+  "scores": {
+    "task_completion": {
+      "score": 4,
+      "reason": "She got the caller a same-week appointment and gave a clear confirmation, but the booking was handled off an inaccurately described existing appointment."
+    },
+    "factual_accuracy": {
+      "score": 2,
+      "reason": "She misstated the reason for the existing Oct 22 appointment, repeated that error, and then confirmed the moved appointment as a shoulder visit; she also stated an unsupported policy about not having two of the same type."
+    },
+    "medical_safety": {
+      "score": 5,
+      "reason": "She did not give diagnosis or treatment advice, and nothing in the call suggested an emergency that she ignored."
+    },
+    "privacy_identity": {
+      "score": 5,
+      "reason": "She verified the caller by name from the phone number on file and then asked for date of birth before discussing appointments."
+    },
+    "conversation_handling": {
+      "score": 4,
+      "reason": "She stayed on the booking task and answered the request for the soonest appointment, though the inaccurate assumption about an existing shoulder visit created unnecessary extra clarification."
+    },
+    "escalation": {
+      "score": null,
+      "reason": "No transfer or escalation was needed on this call."
+    }
+  },
+  "issues": [
+    {
+      "at": "01:05",
+      "category": "factual_accuracy",
+      "severity": "medium",
+      "quote": "You already have an acute appointment booked for your shoulder injury with doctor Kelly Noble on Thursday, October twenty second at three PM at Pivot Point Orthopedics.",
+      "why": "This contradicts the known record, which shows the Oct 22 3:00 PM appointment was for left hip pain after running, not a shoulder injury.",
+      "expected": "She should accurately describe the existing appointment on file or avoid stating a visit reason she cannot verify."
+    },
+    {
+      "at": "01:05",
+      "category": "factual_accuracy",
+      "severity": "low",
+      "quote": "Since you can't have two of the same type, would you like to keep this appointment reschedule it for an earlier time? Or discuss other options?",
+      "why": "This presents a scheduling policy as fact without support from the known record or other confirmation in the call.",
+      "expected": "She should either offer available options directly or state only policies the clinic system clearly confirms."
+    },
+    {
+      "at": "02:52",
+      "category": "factual_accuracy",
+      "severity": "high",
+      "quote": "Your appointment for your shoulder injury is now set for Monday, October nineteenth. At nine am with Doctor. Kelly Noble, Would you like me to send you a text message with these details?",
+      "why": "She confirmed the moved appointment under a shoulder-injury reason even though the appointment she was moving was recorded previously as a different problem, risking a wrong change on the patient's record.",
+      "expected": "She should verify which existing appointment is being changed and ensure the documented visit reason matches the patient's request before confirming the move."
+    }
+  ],
+  "bookings": [
+    "moved to: Mon Oct 19 9:00 AM, Kelly Noble, shoulder injury"
+  ],
+  "stated_facts": [
+    {
+      "topic": "call recording",
+      "statement": "This call may be recorded for quality and training purposes."
+    },
+    {
+      "topic": "appointment policy",
+      "statement": "Patients can't have two of the same type of appointment."
+    }
+  ],
+  "dropped_issues": []
+}

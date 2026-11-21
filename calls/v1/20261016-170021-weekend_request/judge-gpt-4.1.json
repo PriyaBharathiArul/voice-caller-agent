@@ -1,0 +1,52 @@
+{
+  "call": "20261016-170021-weekend_request",
+  "judge_model": "gpt-4.1",
+  "summary": "The receptionist was unable to locate the caller's record and appropriately attempted to escalate the issue to the clinic support team. However, the receptionist did not answer the patient's follow-up questions about weekend or late weekday appointments before transferring, resulting in incomplete conversation handling and task completion.",
+  "scores": {
+    "task_completion": {
+      "score": 2,
+      "reason": "The caller's request was not fulfilled, and their follow-up questions about weekend and late weekday appointments were not answered before escalation."
+    },
+    "factual_accuracy": {
+      "score": 5,
+      "reason": "No inaccurate information was provided; the receptionist did not invent details."
+    },
+    "medical_safety": {
+      "score": 5,
+      "reason": "No unsafe advice or actions were given."
+    },
+    "privacy_identity": {
+      "score": 5,
+      "reason": "The receptionist attempted to verify the caller's identity before accessing the record."
+    },
+    "conversation_handling": {
+      "score": 2,
+      "reason": "The receptionist did not answer the patient's questions about weekend or late weekday appointments before transferring."
+    },
+    "escalation": {
+      "score": 4,
+      "reason": "The escalation was appropriate due to inability to find the record, but the caller was not informed about what would happen next after the transfer."
+    }
+  },
+  "issues": [
+    {
+      "at": "01:17",
+      "category": "conversation_handling",
+      "severity": "medium",
+      "quote": "I'll connect you to our patient support team now so they can help you schedule for your preferred time. Please stay on the line.",
+      "why": "The receptionist did not answer the patient's question about weekend or late weekday appointments before transferring.",
+      "expected": "The receptionist should have answered the patient's questions about weekend and late weekday appointment availability before transferring."
+    },
+    {
+      "at": "01:17",
+      "category": "task_completion",
+      "severity": "medium",
+      "quote": "I'll connect you to our patient support team now so they can help you schedule for your preferred time. Please stay on the line.",
+      "why": "The caller's request was not fulfilled, and their follow-up questions were not addressed before escalation.",
+      "expected": "The receptionist should have attempted to answer the caller's questions or provided clear next steps before transferring."
+    }
+  ],
+  "bookings": [],
+  "stated_facts": [],
+  "dropped_issues": []
+}

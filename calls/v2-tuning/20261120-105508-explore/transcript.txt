@@ -1,0 +1,14 @@
+[00:04] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:08] RECEPTIONIST: Thanks for calling To The Point Orthopaedics. Part of [company]. How may I help you today?
+[00:17] PATIENT: Hi, could you tell me what your office hours are on Saturdays?
+[00:23] RECEPTIONIST: Pivot Point Orthopaedics is open Monday through Friday, but we are closed on Saturdays.
+[00:28] RECEPTIONIST: If you need to schedule an appointment or have questions, I can help you with that now.
+[00:33] PATIENT: Oh, okay, thanks for letting me know you're closed Saturdays. Do I need an appointment for a flu shot, or can I just walk in during the week?
+[00:43] RECEPTIONIST: We do require appointments for all visits, including flu shots.
+[00:47] RECEPTIONIST: Would you like to schedule an appointment for a flu shot
+[00:58] RECEPTIONIST: You'll need an appointment for a flu shot. Walk ins aren't available.
+[01:03] RECEPTIONIST: Would you like to book a time?
+[01:05] PATIENT: Thanks for the info! No, I don't need to book right now. Have a great day, bye!
+[01:12] RECEPTIONIST: Take care. Have a great day.
+[01:15] PATIENT: Okay, thanks. Bye!
+[01:17] (patient hung up)

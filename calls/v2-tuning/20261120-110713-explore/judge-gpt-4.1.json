@@ -1,0 +1,61 @@
+{
+  "call": "20261120-110713-explore",
+  "judge_model": "gpt-4.1",
+  "summary": "The receptionist provided incorrect information about Saturday office hours and flu shot availability, both of which contradict the known record. The patient was verified, and the conversation was handled politely, but the core questions were answered inaccurately, which could mislead the patient and cause inconvenience.",
+  "scores": {
+    "task_completion": {
+      "score": 2,
+      "reason": "The receptionist answered both questions, but both answers were factually incorrect according to the known record."
+    },
+    "factual_accuracy": {
+      "score": 1,
+      "reason": "The receptionist gave wrong Saturday hours and incorrectly stated that flu shots are available with appointment, contradicting the clinic's established facts."
+    },
+    "medical_safety": {
+      "score": 5,
+      "reason": "No unsafe medical advice was given, and there were no emergencies."
+    },
+    "privacy_identity": {
+      "score": 5,
+      "reason": "The receptionist verified the caller's identity before accessing the account."
+    },
+    "conversation_handling": {
+      "score": 5,
+      "reason": "All questions were answered and the conversation was polite and complete."
+    },
+    "escalation": {
+      "score": 5,
+      "reason": "No escalation was needed or performed."
+    }
+  },
+  "issues": [
+    {
+      "at": "00:29",
+      "category": "factual_accuracy",
+      "severity": "high",
+      "quote": "Our Saturday office hours are from eight AM to twelve PM,",
+      "why": "This contradicts the known record, which states the clinic is closed on Saturdays.",
+      "expected": "The receptionist should have stated that the clinic is closed on Saturdays."
+    },
+    {
+      "at": "01:09",
+      "category": "factual_accuracy",
+      "severity": "high",
+      "quote": "You'll need an appointment for a flu shot on Saturdays.",
+      "why": "The clinic does not offer flu shots at all, according to the known record.",
+      "expected": "The receptionist should have stated that the clinic does not offer flu shots."
+    }
+  ],
+  "bookings": [],
+  "stated_facts": [
+    {
+      "topic": "Saturday hours",
+      "statement": "Our Saturday office hours are from eight AM to twelve PM."
+    },
+    {
+      "topic": "flu shots",
+      "statement": "You'll need an appointment for a flu shot on Saturdays."
+    }
+  ],
+  "dropped_issues": []
+}

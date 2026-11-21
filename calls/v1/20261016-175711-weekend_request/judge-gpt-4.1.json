@@ -1,0 +1,50 @@
+{
+  "call": "20261016-175711-weekend_request",
+  "judge_model": "gpt-4.1",
+  "summary": "The receptionist handled the call well, confirming the caller's identity, clarifying appointment needs, and accurately communicating the clinic's hours and availability. The patient was offered the earliest possible slot after their preferred time, and all questions were answered clearly. No issues were found.",
+  "scores": {
+    "task_completion": {
+      "score": 5,
+      "reason": "The caller was offered the earliest available appointment after her preferred time and confirmed the booking."
+    },
+    "factual_accuracy": {
+      "score": 5,
+      "reason": "All information about clinic hours and appointment availability was accurate and consistent with the known record."
+    },
+    "medical_safety": {
+      "score": 5,
+      "reason": "No medical advice was given; the receptionist appropriately triaged the urgency of the injury."
+    },
+    "privacy_identity": {
+      "score": 5,
+      "reason": "The receptionist verified the caller's identity before accessing the account."
+    },
+    "conversation_handling": {
+      "score": 5,
+      "reason": "All questions were answered, and the conversation flowed smoothly without dropped questions or loops."
+    },
+    "escalation": {
+      "score": 5,
+      "reason": "No escalation was needed, and the receptionist handled the call appropriately."
+    }
+  },
+  "issues": [],
+  "bookings": [
+    "Mon Oct 19 3:45 PM, Dr. Kelly Noble, sprained wrist"
+  ],
+  "stated_facts": [
+    {
+      "topic": "Sunday hours",
+      "statement": "The office is not open on Sundays."
+    },
+    {
+      "topic": "Saturday hours",
+      "statement": "There were no weekend appointments available. The office has openings Monday through Friday."
+    },
+    {
+      "topic": "latest weekday appointment time",
+      "statement": "The latest available slot each weekday is three forty five PM. There are no appointments after four PM."
+    }
+  ],
+  "dropped_issues": []
+}

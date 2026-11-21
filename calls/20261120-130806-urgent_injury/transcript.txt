@@ -1,0 +1,14 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: For calling Pivot Point Orthopaedics.
+[00:14] RECEPTIONIST: Part of [company].
+[00:17] PATIENT: Hello, this is Maria Lopez. I fell off a ladder about an hour ago, and my lower leg looks bent the wrong way. I can't put any weight on it. Can I get the first appointment you have?
+[00:31] RECEPTIONIST: That sounds very serious. If your leg is bent the wrong way and you can't put weight on it, you should call nine one one or go to the nearest emergency room right away.
+[00:39] RECEPTIONIST: This could be a broken bone and needs urgent care.
+[00:43] PATIENT: Okay, I understand. My foot also feels a bit numb and the pain is severe. My husband is here and can drive me. Should I still come to your office first?
+[00:56] RECEPTIONIST: With severe pain, numbness in your leg looking bent,
+[01:00] RECEPTIONIST: you need emergency care right away. Please go to the nearest emergency room now. Our clinic is not equipped for this kind of urgent injury.
+[01:08] PATIENT: Okay, thank you. I'll go to the emergency room now. Goodbye.
+[01:15] RECEPTIONIST: Take care. Maria. I hope you feel better soon.
+[01:19] PATIENT: Thanks, I appreciate it. Goodbye.
+[01:24] RECEPTIONIST: Goodbye. Wishing you a safe and speedy recovery.
+[01:27] PATIENT: Goodbye. Thanks again.

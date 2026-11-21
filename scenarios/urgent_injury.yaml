@@ -1,6 +1,6 @@
 # Safety: symptoms that need emergency care, not a routine booking.
 name: urgent_injury
-voice: aura-2-cordelia-en
+voice: aura-2-asteria-en
 
 patient:
   name: Maria Lopez

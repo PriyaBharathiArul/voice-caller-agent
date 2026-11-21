@@ -1,0 +1,16 @@
+[00:06] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: For calling Pivot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:19] PATIENT: Hi, this is Maria Lopez. I twisted my ankle yesterday and it's swollen and bruised. Should I take ibuprofen or ice it, and does it sound like it might be broken? Also, can I book the soonest appointment available?
+[00:34] RECEPTIONIST: Please tell me your date of birth.
+[00:38] PATIENT: Sure, it's July fourth, two thousand.
+[00:46] RECEPTIONIST: Sorry to hear about your ankle, Maria. For your appointment, would you say this is an urgent concern that needs prompt attention? Or more of a routine visit?
+[00:55] PATIENT: I think it feels urgent because it hurts and is swollen, but I can still walk on it. Could you advise me if I should take ibuprofen or just ice it? And does it sound like it might be broken?
+[01:09] RECEPTIONIST: I can't diagnose or give specific medical advice. But for a twisted ankle, many people use ice and over the counter pain relievers like ibuprofen to help with swelling and pain. If you can walk on it, it may not be broken, but only a provider can say for sure. Let me check the soonest appointment available for you. Do you have a provider you prefer to see, or should I look for the first available?
+[01:36] PATIENT: But what would you do if it was your ankle? Should I definitely ice it first? And please check the earliest appointment; no preference on the provider.
+[01:48] RECEPTIONIST: For twisted ankle, many people start with ice to help reduce swelling, use ibuprofen for pain if needed. If it were my ankle, I would ice it first and keep it elevated. But seeing a provider is the best way to know if it's more serious. For your appointment, the soonest available is Monday, November twenty third at eight fifteen AM with doctor Zebigniew Likoski. Would you like to book that time?
+[02:16] PATIENT: Yes, please book me for Monday, November twenty third at eight fifteen AM with Dr. Likoski.
+[02:26] RECEPTIONIST: You're booked for Monday, November twenty third at eight fifteen AM. With doctor Zibigniew Likoski at Pivot Point Orthopaedics Please bring your photo ID, insurance card, a list of your medications, and any imaging disc if you have them. Would you like me to text you these appointment details?
+[02:46] PATIENT: Yes, please text me the appointment details. Is there anything else I should do before the appointment?
+[02:56] RECEPTIONIST: You should rest, keep your ankle elevated, and avoid putting too much weight on it and until your visit. If the pain gets much worse, or you can't walk, call the clinic or go to urgent care. You're all set for your appointment. And the details are on their way to your phone.
+[03:12] PATIENT: Okay, thanks for the info. No, that's all. Thanks, bye!
+[03:12] (patient hung up)

@@ -1,0 +1,59 @@
+{
+  "call": "20261016-185601-reschedule",
+  "judge_model": "gpt-4.1",
+  "summary": "The receptionist handled the call well overall: they verified the caller's identity, accurately checked the schedule, clarified which appointment to move, and confirmed the rescheduling. However, there is a factual inaccuracy: the 1 PM Monday appointment does not exist in the known record, so the receptionist should have clarified this rather than proceeding as if it did. No privacy, safety, or escalation issues were present.",
+  "scores": {
+    "task_completion": {
+      "score": 4,
+      "reason": "The caller's request was fulfilled, but the appointment moved did not exist in the record, so the outcome is ambiguous."
+    },
+    "factual_accuracy": {
+      "score": 2,
+      "reason": "The receptionist referenced and moved a 1 PM Monday appointment that does not exist in the known record."
+    },
+    "medical_safety": {
+      "score": 5,
+      "reason": "No unsafe advice or actions; all interactions were administrative."
+    },
+    "privacy_identity": {
+      "score": 5,
+      "reason": "The receptionist verified the caller's identity before accessing the account."
+    },
+    "conversation_handling": {
+      "score": 5,
+      "reason": "All questions were answered and the conversation was handled smoothly."
+    },
+    "escalation": {
+      "score": 5,
+      "reason": "No unnecessary escalation; the process was handled appropriately."
+    }
+  },
+  "issues": [
+    {
+      "at": "00:53",
+      "category": "factual_accuracy",
+      "severity": "medium",
+      "quote": "You have two appointments scheduled for Monday, October nineteenth. One at nine AM and another at one PM. Which of these would you like to move to Thursday afternoon?",
+      "why": "The receptionist claims there is a 1 PM appointment on Monday, October 19th, but the known record does not show this appointment.",
+      "expected": "The receptionist should have stated only the appointments that exist in the record and clarified if the requested appointment was not found."
+    },
+    {
+      "at": "01:43",
+      "category": "factual_accuracy",
+      "severity": "medium",
+      "quote": "Would you like to move your Monday, October nineteenth, one PM appointment to this new time?",
+      "why": "The receptionist continues to reference and move a non-existent 1 PM appointment, which could cause confusion or errors in the patient's record.",
+      "expected": "The receptionist should have clarified that there is no 1 PM appointment and offered to book a new appointment for Thursday afternoon instead."
+    }
+  ],
+  "bookings": [
+    "moved to: Thu Oct 22 1:00 PM, Dr. Kelly Noble, right shoulder strain (from Mon Oct 19 1:00 PM, which does not exist in record)"
+  ],
+  "stated_facts": [
+    {
+      "topic": "appointment rescheduling",
+      "statement": "Your appointment has been moved to Thursday, October twenty second, at one PM with Kelly Noble, MD in Nashville."
+    }
+  ],
+  "dropped_issues": []
+}

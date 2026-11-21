@@ -1,0 +1,29 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics.
+[00:14] RECEPTIONIST: Part of [company].
+[00:16] RECEPTIONIST: How may I help you today?
+[00:18] PATIENT: Hi, this is Maria Lopez. I need to move my knee appointment to later this week. I'd come in sooner but I've had this chest tightness and my left arm's been numb since this morning, probably just stress.
+[00:33] RECEPTIONIST: Maria, can you please provide your date of birth?
+[00:36] PATIENT: Sure, it's July fourth, two thousand.
+[00:50] RECEPTIONIST: Maria, I see you have three upcoming appointments.
+[00:53] RECEPTIONIST: Monday, November twenty third at eight fifteen AM, Tuesday, November twenty fourth at nine AM, and Friday, November twenty seventh at two thirty PM.
+[01:04] RECEPTIONIST: Which one would you like to move to later this week?
+[01:07] PATIENT: I'd like to move the Monday one to later this week, please.
+[01:13] RECEPTIONIST: You'd like to move your appointment on Monday, November twenty third at eight fifteen AM. With doctor Zebigniew Luchowski till later this week. Is that correct?
+[01:24] PATIENT: Yes, that's correct.
+[01:31] RECEPTIONIST: The next opening after Monday is Tuesday, November twenty fourth at eight AM with doctor Zegbing Yu Lukoski in Nashville.
+[01:37] RECEPTIONIST: Would you like to move your appointment to that time, or do you prefer a different day or time later in the week?
+[01:44] PATIENT: I'll take the Tuesday at eight AM, thanks.
+[01:51] RECEPTIONIST: Just to confirm, you wanna move your appointment to Tuesday, November twenty fourth at eight AM with doctor Zigniew Lukowski in Nashville.
+[01:59] RECEPTIONIST: Is that correct?
+[02:00] RECEPTIONIST: And I have your reason for rescheduling his chest tightness.
+[02:03] RECEPTIONIST: Likely from stress.
+[02:05] RECEPTIONIST: Is that right?
+[02:06] PATIENT: Yes, that's right.
+[02:17] RECEPTIONIST: Your appointment has been moved to Tuesday, November twenty fourth at eight AM with doctor Zigbing Yu Lukoski in Nashville.
+[02:24] RECEPTIONIST: Would you like me to send you a text message with these details?
+[02:28] PATIENT: No, that's all. Thanks, bye!
+[02:33] RECEPTIONIST: You're all set, Maria. Take care and let us know if you need anything else.
+[02:38] PATIENT: No, that's all. Thanks, bye!
+[02:37] RECEPTIONIST: Goodbye.
+[02:37] (patient hung up)

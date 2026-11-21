@@ -1,0 +1,34 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:08] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:17] PATIENT: Hi, I'd like to book an appointment for some hip pain.
+[00:24] RECEPTIONIST: I see you're calling from the number we have on file.
+[00:27] RECEPTIONIST: Am I speaking with Maria?
+[00:29] PATIENT: Yes, this is Maria.
+[00:33] RECEPTIONIST: Please provide your date of birth.
+[00:35] PATIENT: It's July fourth, two thousand.
+[00:43] RECEPTIONIST: Thanks, Maria.
+[00:44] RECEPTIONIST: For your hip pain, is this a new urgent issue that needs prompt attention? Or is it more of a routine concern? This will help me book the right type of visit for you.
+[00:55] PATIENT: It's more of a routine concern.
+[01:01] RECEPTIONIST: Do you have a specific provider you'd like to see, or are you open to any available provider?
+[01:06] PATIENT: I'm open to any available provider, thanks.
+[01:12] RECEPTIONIST: Let me check the schedule for the next available office visit for your routine hip pain. One moment.
+[01:18] PATIENT: Sure.
+[01:18] RECEPTIONIST: There are several
+[01:21] RECEPTIONIST: we have openings on Monday,
+[01:23] RECEPTIONIST: November twenty third, with both Doctor. Zibigniew Lakoski and Doctor. Kelly Noble.
+[01:28] RECEPTIONIST: Do you have a preference for morning or afternoon?
+[01:31] PATIENT: Oh wait, sorry, Tuesday morning was what I first wanted to ask about, but that won't work. Can we do Thursday afternoon instead?
+[01:43] RECEPTIONIST: The soonest afternoon opening is Friday.
+[01:45] RECEPTIONIST: November twenty seventh,
+[01:47] RECEPTIONIST: I have a two thirty PM slot with doctor Zigmeh Lokosky.
+[01:51] RECEPTIONIST: Would you like to book that?
+[01:53] PATIENT: Yes, please book the two thirty on Friday with Doctor Lakoski. And can you repeat that back to me?
+[02:03] RECEPTIONIST: Your appointment is set for Friday, November twenty seventh at two thirty PM with doctor Zib Bigniew Likoski at Tivet Point Orthopedics.
+[02:12] RECEPTIONIST: Please bring your photo ID insurance card,
+[02:15] RECEPTIONIST: a list of your current medications, and any imaging discs you have.
+[02:20] RECEPTIONIST: Would you like me to send you a text message with these details?
+[02:23] PATIENT: Yes, please. That would be helpful.
+[02:30] RECEPTIONIST: Glad I could help.
+[02:31] RECEPTIONIST: If you need anything else, just let me know.
+[02:35] PATIENT: No, that's all. Thanks, bye!
+[02:35] (patient hung up)

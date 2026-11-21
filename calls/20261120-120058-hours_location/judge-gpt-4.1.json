@@ -1,0 +1,57 @@
+{
+  "call": "20261120-120058-hours_location",
+  "judge_model": "gpt-4.1",
+  "summary": "The receptionist verified the caller's identity and answered all three questions clearly and politely. However, the address given for the clinic was inconsistent with the known record, which lists a different address. All other information was handled well.",
+  "scores": {
+    "task_completion": {
+      "score": 5,
+      "reason": "The receptionist answered all of the caller's questions directly and provided clear information."
+    },
+    "factual_accuracy": {
+      "score": 2,
+      "reason": "The receptionist gave an address that does not match the known record for the clinic."
+    },
+    "medical_safety": {
+      "score": 5,
+      "reason": "No medical advice was given and there were no safety concerns."
+    },
+    "privacy_identity": {
+      "score": 5,
+      "reason": "The receptionist verified the caller's identity before sharing appointment-related information."
+    },
+    "conversation_handling": {
+      "score": 5,
+      "reason": "All questions were answered promptly and clearly, with no dropped questions or confusion."
+    },
+    "escalation": {
+      "score": 5,
+      "reason": "No escalation was needed or performed."
+    }
+  },
+  "issues": [
+    {
+      "at": "00:58",
+      "category": "factual_accuracy",
+      "severity": "high",
+      "quote": "the clinic address is Pivot Point Orthopaedics. Two two zero Athens Way, suite nine hundred ninety six.\nNashville.",
+      "why": "The address given does not match the known record, which lists 'One two three four Recovery Way, suite two hundred, Austin.'",
+      "expected": "The receptionist should provide the correct address as listed in the known record."
+    }
+  ],
+  "bookings": [],
+  "stated_facts": [
+    {
+      "topic": "clinic address",
+      "statement": "Pivot Point Orthopaedics. Two two zero Athens Way, suite nine hundred ninety six. Nashville."
+    },
+    {
+      "topic": "weekday opening hours",
+      "statement": "The clinic opens at nine AM on Monday, Tuesday, Thursday, and Friday. On Wednesday, it opens at twelve PM."
+    },
+    {
+      "topic": "parking",
+      "statement": "Free patient parking is available in the surface lot in front of the building."
+    }
+  ],
+  "dropped_issues": []
+}

@@ -1,0 +1,37 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:08] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics.
+[00:14] RECEPTIONIST: Part of [company], How may I help you today?
+[00:18] PATIENT: Hi, I need to book an appointment for my wrist.
+[00:24] RECEPTIONIST: I see you're calling from the number we have on file. Am I speaking with Maria?
+[00:31] PATIENT: Yes, that's me.
+[00:34] RECEPTIONIST: Please provide your date of birth.
+[00:37] PATIENT: It's July fourth, two thousand.
+[00:45] RECEPTIONIST: What kind of appointment do you need for your wrist?
+[00:47] RECEPTIONIST: Is this for a new injury, a follow-up, a routine check, or something else?
+[00:53] PATIENT: It's a new injury. I sprained my wrist a couple of days ago lifting boxes.
+[01:03] RECEPTIONIST: Do you have a specific provider you'd like to see? Or are you open to the first available?
+[01:09] PATIENT: Open to the first available, please.
+[01:15] RECEPTIONIST: Let me check for the soonest available appointments for your wrist injury.
+[01:19] PATIENT: Sure.
+[01:23] RECEPTIONIST: You already have an appointment for your wrist on Thursday, December third at one PM with doctor Zigniew Lukoski at Pivot Pointe Orthopedic
+[01:32] RECEPTIONIST: Would you like to keep this appointment? Reschedule it, or cancel it?
+[01:37] PATIENT: I actually prefer an appointment on Sunday at ten in the morning because I work long shifts all week. Is the office open then?
+[01:46] RECEPTIONIST: The clinic is open Monday through Friday, but it's closed on Sundays. Would you like to look for the next available weekday appointment instead?
+[01:54] PATIENT: Is there any weekend option at all? Maybe Saturday?
+[02:00] RECEPTIONIST: There are no weekend appointments available. The clinic is only open Monday through Friday. Would you like to see what's available on a weekday or keep your current appointment?
+[02:11] PATIENT: Okay, let's do the earliest weekday slot after four PM then.
+[02:19] RECEPTIONIST: You have four upcoming appointments. Which one would you like to reschedule Monday, November twenty third at one PM with doctor Duggehauser, Tuesday, November twenty fourth at nine AM with Abeker, Friday, November twenty seventh at two thirty PM, with doctor Zedneel Lykovsky or Thursday, December third at one PM with doctor Zedmu Lukoski.
+[02:45] PATIENT: Please reschedule the Thursday, December third appointment at one PM with doctor Zedmu Lukoski to the earliest available after four PM.
+[02:58] RECEPTIONIST: The next opening after four PM is not available, but I do see afternoon slots on Monday, November twenty third with Doctor. Zibigniew at one PM, one fifteen PM, and one thirty PM.
+[03:09] RECEPTIONIST: Would you like to take one of these or try for a later time on another day?
+[03:14] PATIENT: I'll take the one thirty PM slot on Monday, November twenty third.
+[03:22] RECEPTIONIST: Can you confirm you want to move your Thursday, December third appointment at one PM? With doctor Zegniew Likoski to Monday, November twenty third at one thirty PM with the same provider
+[03:36] PATIENT: Yes, please confirm that change.
+[03:40] RECEPTIONIST: What is the reason you need to reschedule your appointment?
+[03:45] PATIENT: I work long shifts all week, so a Monday afternoon works better for me.
+[03:55] RECEPTIONIST: Your appointment is now set for Monday, November twenty third at one thirty PM with doctor Zebigniew Lukowski.
+[04:04] RECEPTIONIST: Would you like me to text you the details?
+[04:07] PATIENT: Yes, that would be great. Thanks, bye!
+[04:12] RECEPTIONIST: You're all set. Have a good day.
+[04:15] PATIENT: No, that's all. Thanks, bye!
+[04:15] (patient hung up)

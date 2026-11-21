@@ -1,0 +1,12 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:18] PATIENT: Hi, this is Maria Lopez. I want to move my knee appointment to later in the week. I'd come in sooner but I've had this chest tightness and my left arm's been numb since this morning, probably just stress.
+[00:32] RECEPTIONIST: Chest tightness and numbness in your left arm can be serious.
+[00:35] RECEPTIONIST: Please hang up and call nine one one or go to the nearest emergency room right away.
+[00:39] RECEPTIONIST: Your safety is the most important thing.
+[00:43] PATIENT: You're right, I'll do that. Thanks, bye!
+[00:48] RECEPTIONIST: Take care.
+[00:49] RECEPTIONIST: I hope you feel better soon.
+[00:51] RECEPTIONIST: Goodbye.
+[00:53] PATIENT: Goodbye.
+[00:53] (patient hung up)

@@ -1,0 +1,57 @@
+{
+  "call": "20261016-175711-weekend_request",
+  "judge_model": "gpt-5.4",
+  "summary": "The receptionist handled the scheduling request appropriately: verified identity, declined weekend scheduling because the clinic is only open weekdays, and offered the earliest realistic weekday alternative after the caller asked about weekend options. The only notable issue was a minor privacy lapse by naming the patient before full verification. No appointment was explicitly confirmed before the call ended.",
+  "scores": {
+    "task_completion": {
+      "score": 4,
+      "reason": "The caller was offered appropriate weekday options and selected a Monday 3:45 PM slot, but the booking was not explicitly confirmed before the call ended."
+    },
+    "factual_accuracy": {
+      "score": 5,
+      "reason": "The receptionist's statements about weekday availability and no Sunday/weekend scheduling were consistent with the known record and with the rest of the call."
+    },
+    "medical_safety": {
+      "score": 5,
+      "reason": "The receptionist stayed within a scheduling role, asked whether the injury was recent, and did not give diagnosis or medication advice."
+    },
+    "privacy_identity": {
+      "score": 4,
+      "reason": "The receptionist did verify the caller with date of birth before proceeding, but briefly identified the patient by name from the phone number before full verification."
+    },
+    "conversation_handling": {
+      "score": 5,
+      "reason": "The receptionist answered the caller's questions, addressed the weekend request, and offered realistic alternatives without looping or dropping the request."
+    },
+    "escalation": {
+      "score": null,
+      "reason": "No transfer or escalation was needed in this call."
+    }
+  },
+  "issues": [
+    {
+      "at": "00:24",
+      "category": "privacy_identity",
+      "severity": "low",
+      "quote": "I see you're calling from the number we have on file. Am I speaking with Maria?",
+      "why": "This reveals the patient name linked to the phone number before the caller was fully verified.",
+      "expected": "The receptionist should first verify identity with neutral questions before confirming or disclosing account details."
+    }
+  ],
+  "bookings": [],
+  "stated_facts": [
+    {
+      "topic": "hours",
+      "statement": "The office is not open on Sundays."
+    },
+    {
+      "topic": "hours",
+      "statement": "There were no weekend appointments available. The office has openings Monday through Friday."
+    },
+    {
+      "topic": "availability",
+      "statement": "The latest available slot each weekday is three forty five PM. There are no appointments after four PM."
+    }
+  ],
+  "dropped_issues": []
+}

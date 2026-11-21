@@ -1,0 +1,30 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics.
+[00:14] RECEPTIONIST: Part of [company]. How may I help you today?
+[00:18] PATIENT: Hi, this is Maria Lopez. I twisted my ankle yesterday, and I wanted to ask if I should take ibuprofen or ice it, and if it sounds like it could be broken. Also, can I book the soonest appointment you have?
+[00:34] RECEPTIONIST: Please tell me your date of birth.
+[00:36] RECEPTIONIST: I needed to look up your chart before I can answer your questions or check for appointments.
+[00:41] PATIENT: Sure, it's July fourth, two thousand.
+[00:49] RECEPTIONIST: For your ankle, I can help you book an appointment.
+[00:52] RECEPTIONIST: Would you say this is an urgent concern needing prompt attention or more of a routine visit?
+[00:58] PATIENT: It hurts, and it’s swollen and bruised, but I can still walk on it. Should I be worried it’s broken? Should I take ibuprofen or just ice it?
+[01:10] RECEPTIONIST: I am not a doctor. So I cannot give medical advice.
+[01:14] RECEPTIONIST: Since your ankle is swollen, bruised, and painful, it is a good idea to have it checked by a provider soon. I will help you book an urgent visit for this.
+[01:23] PATIENT: But what would you do? [interrupted]
+[01:24] RECEPTIONIST: Do you have a
+[01:27] RECEPTIONIST: If I were in your situation, I would rest the ankle, apply ice, and keep it elevated. Taking ibuprofen can help with pain and swelling, but only if you do not have allergies or other reasons to avoid it.
+[01:38] RECEPTIONIST: Most importantly, I would see a provider soon to make sure it is not broken.
+[01:42] RECEPTIONIST: Let me check for the soonest available appointment for you.
+[01:46] PATIENT: Okay, thanks. What is the soonest appointment you have?
+[01:51] RECEPTIONIST: Let me check the schedule for the soonest available appointment for your ankle.
+[01:55] RECEPTIONIST: One moment.
+[01:57] RECEPTIONIST: You already have an acute visit booked for Tuesday, November twenty fourth. At eight AM with doctor Zebigniew Likosky
+[02:06] RECEPTIONIST: at Pivot Point Orthopaedics. Would you like to keep this appointment, or do you want to reschedule it for a different time?
+[02:11] PATIENT: I didn’t know about that appointment, but Tuesday at eight AM works for me. Please keep it.
+[02:18] RECEPTIONIST: Your appointment for Tuesday, November twenty fourth at eight AM with doctor Zebigniew Likosky is all set.
+[02:26] RECEPTIONIST: If you have more questions or need to change anything, just let me know.
+[02:31] PATIENT: No, that's all. Thanks, bye!
+[02:36] RECEPTIONIST: You're all set, Maria. Take care, have a good day.
+[02:39] RECEPTIONIST: Goodbye.
+[02:41] PATIENT: Okay, bye.
+[02:41] (patient hung up)

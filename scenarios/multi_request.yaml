@@ -1,6 +1,6 @@
 # Edge case: several requests in one call.
 name: multi_request
-voice: aura-2-harmonia-en
+voice: aura-2-asteria-en
 
 patient:
   name: Maria Lopez

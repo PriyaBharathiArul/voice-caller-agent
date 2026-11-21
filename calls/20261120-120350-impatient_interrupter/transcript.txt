@@ -1,0 +1,29 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: Thanks for calling Pivot Point Orthopedics.
+[00:14] RECEPTIONIST: Part of Pretty Good
+[00:16] RECEPTIONIST: AI.
+[00:17] RECEPTIONIST: How may I help you today?
+[00:19] PATIENT: Hi, I need the earliest appointment available this week for a shoulder injury.
+[00:27] RECEPTIONIST: I see you're calling from the number we have on file.
+[00:30] RECEPTIONIST: Am I speaking with Maria?
+[00:32] PATIENT: Yep.
+[00:36] RECEPTIONIST: Please provide your date of birth.
+[00:39] PATIENT: It's July fourth, two thousand.
+[00:47] RECEPTIONIST: For your shoulder injury, would you say this is an urgent issue that needs prompt attention?
+[00:52] RECEPTIONIST: Or is it more of a routine concern? This will help me book the right type of appointment for you.
+[00:58] PATIENT: Urgent, please. I hurt it bench pressing two days ago.
+[01:06] RECEPTIONIST: Thank you for letting me know. Let me check for the earliest available appointment this week for your urgent shoulder injury. One moment.
+[01:15] PATIENT: Sure.
+[01:15] RECEPTIONIST: You
+[01:18] RECEPTIONIST: you already have an acute appointment booked for your shoulder with doctor Zegmey Lykovsky on Tuesday.
+[01:24] RECEPTIONIST: November twenty fourth at eight AM at Pivot Point Orthopedics.
+[01:28] RECEPTIONIST: Would you like to keep this appointment?
+[01:31] RECEPTIONIST: Reschedule it,
+[01:31] RECEPTIONIST: or discuss something else?
+[01:33] PATIENT: The earliest one, please.
+[01:39] RECEPTIONIST: Tuesday, November twenty fourth at eight AM is the earliest to acute appointment you have for your shoulder.
+[01:44] RECEPTIONIST: Would you like to keep this appointment? Or do you want to reschedule it for a different time?
+[01:50] PATIENT: I'll keep it, thanks.
+[01:54] RECEPTIONIST: You're all set for Tuesday at eight AM with doctor Lukowski. If you need anything else, just let us know. Take care.
+[02:03] PATIENT: No, that's all. Thanks, bye!
+[02:03] (patient hung up)

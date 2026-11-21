@@ -1,6 +1,6 @@
 # Edge case: the caller changes their answer mid-call.
 name: change_mind
-voice: aura-2-hera-en
+voice: aura-2-asteria-en
 
 patient:
   name: Maria Lopez

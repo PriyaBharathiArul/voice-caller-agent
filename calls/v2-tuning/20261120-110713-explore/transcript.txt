@@ -1,0 +1,19 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:08] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics. Part of [company]. May I help you today?
+[00:18] PATIENT: Hi, this is Maria Lopez. Could you tell me what your office hours are on Saturdays?
+[00:26] RECEPTIONIST: Let me check the Saturday office hours for you.
+[00:29] RECEPTIONIST: One moment. Our Saturday office hours are from eight AM to twelve PM,
+[00:42] RECEPTIONIST: Our Saturday office hours are eight AM to twelve PM.
+[00:46] RECEPTIONIST: You please provide your date of birth?
+[00:49] PATIENT: Sure, it's July fourth, two thousand.
+[00:56] RECEPTIONIST: I have you as Maria Lopez,
+[00:59] RECEPTIONIST: If you need anything else, just let me know.
+[01:02] PATIENT: Thanks. Do I need an appointment for a flu shot on Saturdays, or can I just walk in?
+[01:09] RECEPTIONIST: You'll need an appointment for a flu shot on Saturdays. Would you like to schedule one?
+[01:15] PATIENT: Not right now, thanks. That answers my questions. Appreciate your help!
+[01:22] RECEPTIONIST: Welcome.
+[01:23] RECEPTIONIST: Maria, if you need anything else,
+[01:26] RECEPTIONIST: just give us a call.
+[01:27] RECEPTIONIST: Have a great day.
+[01:29] PATIENT: You too, thanks! Bye!
+[01:31] (patient hung up)

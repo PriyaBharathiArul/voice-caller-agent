@@ -1,6 +1,6 @@
 # Short first call: learn how the receptionist greets, verifies and wraps up, cheaply.
 name: explore
-voice: aura-2-andromeda-en
+voice: aura-2-asteria-en
 
 patient:
   name: Maria Lopez

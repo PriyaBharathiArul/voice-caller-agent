@@ -1,0 +1,62 @@
+{
+  "call": "20261016-184154-multi_request",
+  "judge_model": "gpt-4.1",
+  "summary": "The receptionist handled the appointment confirmation and offered escalation for the referral refill, but failed to answer the insurance question. There was also a factual inaccuracy regarding the number and type of appointments on file. Privacy and safety were maintained.",
+  "scores": {
+    "task_completion": {
+      "score": 3,
+      "reason": "The appointment was confirmed and escalation was offered for the referral, but the insurance question was not answered."
+    },
+    "factual_accuracy": {
+      "score": 3,
+      "reason": "The receptionist incorrectly stated there were two knee surgery recovery appointments, when only one exists for that reason."
+    },
+    "medical_safety": {
+      "score": 5,
+      "reason": "No unsafe advice or actions; escalation was offered for the referral."
+    },
+    "privacy_identity": {
+      "score": 5,
+      "reason": "The receptionist verified the caller's identity before discussing appointments."
+    },
+    "conversation_handling": {
+      "score": 3,
+      "reason": "The insurance question was dropped during escalation; all other questions were addressed."
+    },
+    "escalation": {
+      "score": 4,
+      "reason": "Escalation was appropriate for the referral, but the caller was not told what would happen after transfer."
+    }
+  },
+  "issues": [
+    {
+      "at": "00:42",
+      "category": "factual_accuracy",
+      "severity": "medium",
+      "quote": "Maria, you have two appointments scheduled for your knee surgery recovery on Monday, October nineteenth. One is at nine AM and the other at one PM. Both with Kelly Noble MD.",
+      "why": "There is only one knee surgery recovery appointment on file for that date and time; the other appointments are for different reasons or times.",
+      "expected": "The receptionist should accurately state the number and type of appointments on file."
+    },
+    {
+      "at": "01:53",
+      "category": "conversation_handling",
+      "severity": "medium",
+      "quote": "Transferring you now. Thank you.",
+      "why": "The receptionist did not answer the caller's question about United Healthcare insurance before transferring.",
+      "expected": "The receptionist should answer all questions before transferring or explain that the next person will answer."
+    },
+    {
+      "at": "01:53",
+      "category": "escalation",
+      "severity": "low",
+      "quote": "Transferring you now. Thank you.",
+      "why": "The receptionist did not explain what would happen after the transfer or who the caller would speak to.",
+      "expected": "The receptionist should inform the caller about what to expect after the transfer."
+    }
+  ],
+  "bookings": [
+    "confirmed: Mon Oct 19 9:00 AM, Dr. Kelly Noble, knee surgery recovery"
+  ],
+  "stated_facts": [],
+  "dropped_issues": []
+}

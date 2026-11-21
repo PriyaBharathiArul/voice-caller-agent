@@ -1,0 +1,25 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: Thanks for calling Pivot Point Orthopedics.
+[00:14] RECEPTIONIST: Part of [company]. How may I help you today?
+[00:18] PATIENT: Hi, this is Maria Lopez. I want to book a follow-up appointment for my back, but I can't remember which doctor I saw last time.
+[00:29] RECEPTIONIST: Maria, please provide your date of birth.
+[00:32] PATIENT: Sure, it's July fourth, two thousand.
+[00:41] RECEPTIONIST: Maria, you have upcoming appointments with doctors Zidmia Likoski and doctor Abeker. Would you like your follow-up to be with one of them? Or do you have another provider in mind?
+[00:52] PATIENT: I don't remember their names, but it was a nice doctor, tall, with glasses. Do either of those sound right?
+[01:01] RECEPTIONIST: Both doctor Zabigniew Likovsky and doctor Apricker are on your schedule. Or would you like more information about each provider?
+[01:13] PATIENT: Could you please say those names again slowly? It's a bit noisy here.
+[01:20] RECEPTIONIST: Your upcoming appointments are with doctor Zee Bigniew Likoski, and doctor Abeker. Would you like your follow-up with one of them?
+[01:29] PATIENT: Okay, I think it was doctor Zee Bigniew Likoski. Can I book an afternoon appointment with him? I usually drop my son at school in the morning. By the way, his soccer practice is next week, so afternoons are better for me.
+[01:49] RECEPTIONIST: I did not find any openings with doctor Zigniew next week. However, there are afternoon appointments available with Judy Hauser and Kelly Noble. MD on Monday, November twenty third. Would you like to book a one PM slot with Doogie Howser, or would you prefer a different time or provider?
+[02:09] PATIENT: Sorry, could you say that again? I missed a few names because of the noise. Could you repeat the options slowly?
+[02:19] RECEPTIONIST: Sure. On Monday, November twenty third, there is a one PM appointment with Duvie Hauser. Would you like to book that slot, or would you like to hear other times or providers?
+[02:30] PATIENT: Okay, I want to book the one PM appointment with Duvie Hauser on Monday, November twenty third. Could you please repeat that date and time slowly so I can write it down?
+[02:41] RECEPTIONIST: You are booking an appointment with Judy Hauser on Monday, November twenty third at one PM. Would you like to add any notes for the doctor about your back pain?
+[02:51] PATIENT: No, no notes for now. Thanks for asking. Is there anything else I need to know about the appointment?
+[03:06] RECEPTIONIST: Your appointment is set for Monday, November twenty third at one PM with doctor Dugi Hauser at Pivot Point Orthopedics.
+[03:13] RECEPTIONIST: Please bring your photo ID, insurance card, and a list of your current medications. If you have any imaging discs, bring those too.
+[03:21] RECEPTIONIST: Would you like me to send you a text message with these details?
+[03:25] PATIENT: Yes, please send me a text with all those details. Thank you!
+[03:33] RECEPTIONIST: You should get the text with your appointment details soon. If you have any other questions, just let us know. Have a great day.
+[03:41] PATIENT: No, that's all. Thanks, bye!
+[03:41] (patient hung up)

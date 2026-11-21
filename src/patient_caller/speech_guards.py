@@ -72,6 +72,14 @@ async def first_paragraph(stream: AsyncIterable) -> AsyncIterable:
 # Occasionally the LLM writes a tool call as plain text ("functions.end_call()") instead of calling it.
 TOOL_TEXT = re.compile(r"\s*\bfunctions\.\w+\([^)]*\)")
 _PREFIX = "functions."
+WRITTEN_END_CALL = re.compile(r"\bfunctions\.end_call\(")
+
+
+def wrote_end_call(patient_text: str) -> bool:
+    """True when the LLM wrote the hang-up as text ("Goodbye. functions.end_call()") instead of
+    calling the tool. The voice never says it (strip_tool_calls), but the call wouldn't end either:
+    in the v2 reproduction calls this left the patient saying "Goodbye" over and over."""
+    return bool(WRITTEN_END_CALL.search(patient_text))
 
 
 async def strip_tool_calls(text: AsyncIterable[str]) -> AsyncIterable[str]:

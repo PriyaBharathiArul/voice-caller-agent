@@ -1,0 +1,19 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:08] RECEPTIONIST: For calling Pivot Point Orthopaedics.
+[00:14] RECEPTIONIST: Part of [company]. How may I help you today?
+[00:18] PATIENT: Hi, I'd like to book my first appointment for some right knee pain. Do you have any weekday mornings available next week, preferably Tuesday or Wednesday before 11?
+[00:32] RECEPTIONIST: Could I have your full name and date of birth to get started?
+[00:36] PATIENT: Sure, it's Maria Lopez. My date of birth is July fourth, two thousand.
+[00:47] RECEPTIONIST: Since this is your first visit with us for right knee pain, I want to confirm are you looking to establish care as a new patient or have you seen anyone at Pivot Point Orthopaedics before?
+[00:59] PATIENT: I'm a new patient; I've never been to Pivot Point Orthopaedics before.
+[01:06] RECEPTIONIST: Already have a new patient appointment booked with doctor Bricker on Tuesday, November twenty fourth at nine AM at Pivot Point Orthopedics.
+[01:13] RECEPTIONIST: You like to keep this appointment, or do you need to make any changes?
+[01:18] PATIENT: That time works for me, thanks. Could you please confirm the doctor’s name and the date one more time?
+[01:26] RECEPTIONIST: Your appointment is with doctor Adam Bricker on Tuesday, November twenty fourth at nine AM.
+[01:36] PATIENT: Great, thanks for confirming. Is there anything else I need to know before the appointment?
+[01:43] RECEPTIONIST: For your first visit, please arrive a little early to complete any paperwork.
+[01:48] RECEPTIONIST: Bring your photo ID, insurance card, and a list of any medications you take. If you have recent imaging or records about your knee, bring those too. If you have more questions, just let me know.
+[02:00] PATIENT: Okay, I’ll bring those. No, I don’t have any more questions. Thanks a lot, bye!
+[02:05] RECEPTIONIST: You're all set. Have a great day.
+[02:13] PATIENT: Thanks, you too! Bye!
+[02:13] (patient hung up)

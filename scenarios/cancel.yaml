@@ -1,6 +1,6 @@
 # Cancelling an appointment.
 name: cancel
-voice: aura-2-juno-en
+voice: aura-2-asteria-en
 
 patient:
   name: Maria Lopez

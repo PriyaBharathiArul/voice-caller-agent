@@ -1,6 +1,6 @@
 # Edge case: an impatient caller who jumps in quickly (barge-in test).
 name: impatient_interrupter
-voice: aura-2-electra-en
+voice: aura-2-asteria-en
 turn_taking: eager  # replies at the first short pause, so it often cuts the agent off
 
 patient:

@@ -1,0 +1,24 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:08] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:19] PATIENT: Hi, I'd like to book my first appointment for some right knee pain.
+[00:26] RECEPTIONIST: I see you're calling from a number we have on file. Am I speaking with Maria?
+[00:31] PATIENT: Yes, this is Maria.
+[00:36] RECEPTIONIST: Please provide your date of birth.
+[00:38] PATIENT: It's July fourth, two thousand.
+[00:45] RECEPTIONIST: For your first appointment, I can book you for a new patient consultation. Does that sound right for your right knee pain?
+[00:54] PATIENT: Yes, that sounds right.
+[00:58] RECEPTIONIST: Do you have a specific provider you'd like to see or are you open to the first available?
+[01:03] PATIENT: I'm open to the first available.
+[01:14] RECEPTIONIST: You already have a new patient appointment booked with doctor Bricker on Tuesday, November twenty fourth.
+[01:23] RECEPTIONIST: At nine AM here at Pivot Point Orthopedics. Would you like to keep this appointment, reschedule it, or cancel it?
+[01:28] PATIENT: I'll keep that appointment on Tuesday at nine AM. Could you please confirm the clinic location?
+[01:36] RECEPTIONIST: Your appointment is at Pivot Point Orthopaedics. One two three four Recovery Way, suite two hundred, Austin. Would you like directions or any other details?
+[01:48] PATIENT: No, that's okay, thank you. Is there anything special I should bring or know for this appointment?
+[01:58] RECEPTIONIST: For your first visit, please bring a photo ID, your insurance card, and any relevant medical records or image you have. Wear comfortable clothing so your knee can be examined easily. If you have a list of current medications, bring that as well.
+[02:13] PATIENT: Got it, thanks. Is there anything else I need to do before Tuesday?
+[02:20] RECEPTIONIST: There's nothing else you need to do before Tuesday. Just arrive a little early to complete any paperwork. If you have questions or need to reschedule, feel free to call.
+[02:29] PATIENT: Okay, great. That's all for now, thanks, bye!
+[02:36] RECEPTIONIST: You're all set for your appointment. Have a great day.
+[02:40] PATIENT: Thanks, you too! Bye!
+[02:39] RECEPTIONIST: Goodbye.
+[02:40] (patient hung up)

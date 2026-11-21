@@ -1,0 +1,87 @@
+{
+  "call": "20261017-130543-weekend_request",
+  "judge_model": "gpt-5.4",
+  "summary": "The receptionist correctly said the clinic is closed on weekends and offered a weekday alternative, but she relied on incorrect appointment information from the caller's record and completed a reschedule based on those wrong details.",
+  "scores": {
+    "task_completion": {
+      "score": 2,
+      "reason": "A weekday alternative was confirmed, but it appears the reschedule was done against incorrect appointment details, so the caller may not have gotten the intended real appointment changed."
+    },
+    "factual_accuracy": {
+      "score": 1,
+      "reason": "The receptionist gave multiple appointment details that conflict with the known record and also stated unsupported Wednesday evening hours."
+    },
+    "medical_safety": {
+      "score": 5,
+      "reason": "The receptionist did not give diagnosis or medication advice and handled the urgent injury as a scheduling matter without unsafe guidance."
+    },
+    "privacy_identity": {
+      "score": 5,
+      "reason": "She verified the caller by name and date of birth before discussing account-specific appointments."
+    },
+    "conversation_handling": {
+      "score": 4,
+      "reason": "She answered the weekend and scheduling questions without looping, but the incorrect account information created avoidable confusion."
+    },
+    "escalation": {
+      "score": null,
+      "reason": "No transfer or escalation was needed in this call."
+    }
+  },
+  "issues": [
+    {
+      "at": "01:20",
+      "category": "factual_accuracy",
+      "severity": "high",
+      "quote": "you already have an appointment for your wrist with doctor Kelly Noble on Monday, October nineteenth at nine AM here at Pivot Point Orthopedics.",
+      "why": "This contradicts the known record, which does not show a current Monday 9 AM wrist appointment with Kelly Noble.",
+      "expected": "The receptionist should accurately read the existing appointment from the record or say that no such appointment is currently booked."
+    },
+    {
+      "at": "01:44",
+      "category": "factual_accuracy",
+      "severity": "medium",
+      "quote": "We're not open on Sundays. The clinic is open Monday through Friday, with some evening hours on Wednesday. Would you like to look for a later appointment on a weekday or keep your current one on Monday morning?",
+      "why": "The statement about Wednesday evening hours is inconsistent with the known availability that there are no appointments after 4 PM on any weekday.",
+      "expected": "The receptionist should give hours and availability that match the clinic's established schedule."
+    },
+    {
+      "at": "02:29",
+      "category": "factual_accuracy",
+      "severity": "high",
+      "quote": "You have two upcoming appointments with Doctor. Kelly Noble at Pivot Point Orthopaedics. One on Monday, October nineteenth at nine AM, and another on Thursday, October twenty second at one pm. Which of these would you like to reschedule for a later weekday afternoon?",
+      "why": "These appointment details conflict with the known record, which shows different active appointments and times, so the receptionist was presenting incorrect options from the account.",
+      "expected": "The receptionist should identify the actual upcoming appointments on file before asking which one to change."
+    },
+    {
+      "at": "03:43",
+      "category": "task_completion",
+      "severity": "high",
+      "quote": "Your appointment is being moved to Tuesday, October twentieth at three PM. With doctor Kelly Noble at our Nashville location Please remember to bring a photo ID and your insurance card. Would you like a reminder of your new appointment details sent to you?",
+      "why": "Because the appointment being moved was described incorrectly earlier in the call, this confirmation may have changed the wrong visit or left the real booked appointments unresolved.",
+      "expected": "The receptionist should first verify the correct existing appointment and then confirm the reschedule of that actual visit."
+    }
+  ],
+  "bookings": [
+    "moved to: Tue Oct 20 3:00 PM, Kelly Noble, sprained wrist"
+  ],
+  "stated_facts": [
+    {
+      "topic": "call recording",
+      "statement": "This call may be recorded for quality and training purposes."
+    },
+    {
+      "topic": "hours",
+      "statement": "We're not open on Sundays. The clinic is open Monday through Friday, with some evening hours on Wednesday."
+    },
+    {
+      "topic": "hours",
+      "statement": "We're closed on weekends, including Saturday."
+    },
+    {
+      "topic": "visit prep",
+      "statement": "Please remember to bring a photo ID and your insurance card."
+    }
+  ],
+  "dropped_issues": []
+}

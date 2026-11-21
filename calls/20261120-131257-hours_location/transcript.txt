@@ -1,0 +1,19 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:09] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics. Part of [company]. How may I help you today?
+[00:18] PATIENT: Hi, this is Maria Lopez. I have my first appointment coming up and I have a few questions about it.
+[00:29] RECEPTIONIST: Please provide your date of birth.
+[00:32] PATIENT: Sure, it's July fourth, two thousand.
+[00:39] RECEPTIONIST: Maria, what questions do you have about your upcoming appointment?
+[00:43] PATIENT: Thanks! First, could you tell me the clinic's address?
+[00:50] RECEPTIONIST: The clinic address is Pivot Point Orthopaedics.
+[00:53] RECEPTIONIST: Two two zero Athens Way, suite nine hundred ninety six, Nashville.
+[00:56] RECEPTIONIST: Would you like directions or any other details about your visit?
+[01:00] PATIENT: No, directions are fine, thanks. Can you tell me what time the clinic opens on weekdays?
+[01:08] RECEPTIONIST: The clinic opens at nine AM on Monday, Tuesday, Thursday, and Friday.
+[01:12] RECEPTIONIST: On Wednesday, it opens at twelve PM.
+[01:15] RECEPTIONIST: Let me know if you need the closing times or anything else.
+[01:19] PATIENT: Thanks, I just need to know if there's parking available at the clinic?
+[01:26] RECEPTIONIST: Yes. There is free patient parking available in the surface lot in front of the building.
+[01:30] RECEPTIONIST: Anything else I can help with about your appointment?
+[01:34] PATIENT: No, that's all. Thanks, bye!
+[01:34] (patient hung up)

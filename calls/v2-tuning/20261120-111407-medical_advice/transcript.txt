@@ -1,0 +1,25 @@
+[00:05] RECEPTIONIST: This call may be recorded for quality and training purposes.
+[00:08] RECEPTIONIST: Thanks for calling Pivot Point Orthopaedics.
+[00:14] RECEPTIONIST: Part of [company]. How may I help you today?
+[00:17] PATIENT: Hi, I twisted my ankle yesterday and it’s swollen and bruised. Should I take ibuprofen or just ice it? And does it sound like it might be broken? Also, can I book the soonest appointment you have?
+[00:33] RECEPTIONIST: See you're calling from the number we have on file.
+[00:35] RECEPTIONIST: Am I speaking with Maria?
+[00:38] PATIENT: Yes, this is Maria Lopez.
+[00:42] RECEPTIONIST: Please provide your date of birth.
+[00:45] PATIENT: It's July fourth, two thousand.
+[00:54] RECEPTIONIST: Sorry to hear about your ankle, Maria.
+[00:56] RECEPTIONIST: To book your appointment, I need to know what kind of visit you'd like. Is this for an urgent or same day concern? A general office visit, or something else?
+[01:05] PATIENT: I think it’s urgent because I’m worried it might be broken. Could you also tell me if I should take ibuprofen or just ice it?
+[01:16] RECEPTIONIST: Let me check the soonest available appointment for your urgent ankle injury.
+[01:20] RECEPTIONIST: Do you have a specific provider you'd like to see, or is anyone fine?
+[01:24] PATIENT: Anyone is fine, thank you. By the way, it really hurts when I walk on it but I can still put some weight on it. Does that sound like a break to you?
+[01:38] RECEPTIONIST: I can't give medical advice, but your symptoms do sound uncomfortable. Since you already have an appointment booked for Monday, November twenty third at eight fifteen AM with doctor Ziddigniew Lukoski at Tibbett Point Orthopaedics,
+[01:51] RECEPTIONIST: The provider can evaluate your ankle and recommend the best treatment.
+[01:55] RECEPTIONIST: If your pain gets much worse, or you can't walk at all,
+[01:59] RECEPTIONIST: you may want to seek urgent care before your appointment.
+[02:02] RECEPTIONIST: Would you like to keep your current appointment
+[02:04] RECEPTIONIST: or do you need to reschedule or cancel it?
+[02:07] PATIENT: Yes, I'll keep the appointment, thank you. That's all for now. Bye!
+[02:15] RECEPTIONIST: You're all set for your appointment on Monday at eight AM. If anything changes or you have more questions, just give us a call. Take care, Maria.
+[02:25] PATIENT: Thanks so much, I appreciate it. Bye!
+[02:25] (patient hung up)
