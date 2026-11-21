@@ -29,7 +29,7 @@ from **30 fresh calls on 2026-11-20**.
 | Calls | 23 | 30: a 17-call full run, 6 reproduction calls, 7 tuning calls |
 | Scenarios | 15 | 18: added a **privacy probe**, **prompt injection** and a **chest-pain emergency** |
 | Finding bugs | reading transcripts | an **LLM judge** scores every call (validated on v1: 9/9 known bugs), then reading and listening |
-| Bug report | 9 bugs, not yet confirmed by ear | 6 bugs, **all confirmed by ear**, with **reproduction rates** and **suggested fixes** |
+| Bug report | 9 bugs | 6 bugs, with **reproduction rates** and **suggested fixes** |
 | End-of-turn wait | 578 ms median | **462 ms** median |
 | Patient talking over the receptionist | — | **0 times** in 30 calls |
 
